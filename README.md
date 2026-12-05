@@ -1,5 +1,7 @@
 # Evaluating AI: a hands-on workshop
 
+[日本語版はこちら: README_ja.md](README_ja.md)
+
 Materials for a two-hour introduction to evaluating large language models (LLMs), written for historians and other humanities researchers. No programming experience is needed: you run the cells one by one and, where invited, change something small.
 
 Three small open models are given tasks related to historical information, in English and Japanese: checking whether historical statements are true, answering short questions, a published multiple-choice benchmark, reading text in images (OCR), and translation. We then evaluate their replies.
