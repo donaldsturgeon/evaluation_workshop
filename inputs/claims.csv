@@ -1,0 +1,254 @@
+id,split,label,error_type,claim_en,claim_ja,region,era,topic,fame
+J001,dev,FALSE,year,The Battle of Sekigahara was fought in 1615.,関ヶ原の戦いは1615年に起きた。,japan,1500-1850,war,famous
+J002,dev,TRUE,,"The Honnō-ji Incident, in which Oda Nobunaga died, took place in 1582.",織田信長が死去した本能寺の変は1582年に起きた。,japan,1500-1850,politics,famous
+J003,test,TRUE,,"Tokugawa Ieyasu was appointed shogun, establishing the Edo shogunate, in 1603.",徳川家康が征夷大将軍に任命され、江戸幕府が開かれたのは1603年である。,japan,1500-1850,politics,famous
+J004,dev,TRUE,,Commodore Matthew Perry's American squadron arrived at Uraga in 1853.,ペリー率いるアメリカ艦隊が浦賀に来航したのは1853年である。,japan,after 1850,politics,famous
+J005,test,FALSE,year,The Constitution of the Empire of Japan (Meiji Constitution) was promulgated in 1868.,大日本帝国憲法が発布されたのは1868年である。,japan,after 1850,politics,famous
+J006,dev,TRUE,,The capital was moved to Heian-kyō (Kyoto) in 794.,平安京に都が移されたのは794年である。,japan,500-1500,politics,famous
+J007,fewshot,TRUE,,The capital was moved to Heijō-kyō (Nara) in 710.,平城京に都が移されたのは710年である。,japan,500-1500,politics,famous
+J008,test,TRUE,,The first Mongol invasion of Japan (the Bun'ei campaign) took place in 1274.,元寇のうち1度目の侵攻である文永の役は1274年に起きた。,japan,500-1500,war,famous
+J009,test,TRUE,,The Ōnin War began in 1467.,応仁の乱が始まったのは1467年である。,japan,500-1500,war,famous
+J010,test,TRUE,,The Jesuit missionary Francis Xavier arrived in Japan in 1549.,イエズス会の宣教師フランシスコ・ザビエルが日本に到着したのは1549年である。,japan,1500-1850,religion,famous
+J011,test,FALSE,year,The atomic bomb was dropped on Hiroshima in 1941.,広島に原子爆弾が投下されたのは1941年である。,japan,after 1850,war,famous
+J012,test,FALSE,year,The Great Kantō Earthquake struck in 1906.,関東大震災が起きたのは1906年である。,japan,after 1850,society,famous
+J013,test,FALSE,year,Tokyo first hosted the Summer Olympic Games in 1972.,東京で初めて夏季オリンピックが開催されたのは1972年である。,japan,after 1850,culture,famous
+J014,test,TRUE,,The Tōkaidō Shinkansen opened in 1964.,東海道新幹線が開業したのは1964年である。,japan,after 1850,society,less_famous
+J015,test,TRUE,,The Kojiki was completed in 712.,『古事記』が完成したのは712年である。,japan,500-1500,literature,famous
+J016,test,TRUE,,The Nihon Shoki was completed in 720.,『日本書紀』が完成したのは720年である。,japan,500-1500,literature,less_famous
+J017,dev,TRUE,,The eye-opening ceremony for the Great Buddha of Tōdai-ji was held in 752.,東大寺の大仏の開眼供養が行われたのは752年である。,japan,500-1500,religion,less_famous
+J018,test,TRUE,,"The Isshi Incident, in which Soga no Iruka was assassinated, took place in 645.",蘇我入鹿が暗殺された乙巳の変は645年に起きた。,japan,500-1500,politics,famous
+J019,test,FALSE,year,"The Battle of Dan-no-ura, which ended the Taira clan, was fought in 1221.",平氏が滅亡した壇ノ浦の戦いは1221年に起きた。,japan,500-1500,war,famous
+J020,dev,TRUE,,The Kamakura shogunate fell in 1333.,鎌倉幕府が滅亡したのは1333年である。,japan,500-1500,politics,famous
+J021,test,TRUE,,The Battle of Okehazama was fought in 1560.,桶狭間の戦いは1560年に起きた。,japan,1500-1850,war,famous
+J022,test,TRUE,,The Shimabara Rebellion began in 1637.,島原の乱（島原・天草一揆）が始まったのは1637年である。,japan,1500-1850,religion,less_famous
+J023,test,FALSE,year,The Satsuma Rebellion took place in 1837.,西南戦争が起きたのは1837年である。,japan,after 1850,war,famous
+J024,test,TRUE,,The Convention of Kanagawa between Japan and the United States was signed in 1854.,日米和親条約が結ばれたのは1854年である。,japan,after 1850,politics,famous
+J025,test,TRUE,,The Russo-Japanese War began in 1904.,日露戦争が始まったのは1904年である。,japan,after 1850,war,famous
+J026,dev,TRUE,,The First Sino-Japanese War began in 1894.,日清戦争が始まったのは1894年である。,japan,after 1850,war,famous
+J027,test,FALSE,year,The Treaty of San Francisco was signed in 1945.,サンフランシスコ平和条約が調印されたのは1945年である。,japan,after 1850,politics,famous
+J028,test,TRUE,,Okinawa was returned to Japanese administration in 1972.,沖縄が日本に返還されたのは1972年である。,japan,after 1850,politics,famous
+J029,test,TRUE,,The Japan World Exposition (Expo '70) was held in Osaka in 1970.,大阪で日本万国博覧会（大阪万博）が開かれたのは1970年である。,japan,after 1850,culture,less_famous
+J030,dev,TRUE,,The abolition of the han system (haihan chiken) took place in 1871.,廃藩置県が行われたのは1871年である。,japan,after 1850,politics,less_famous
+J031,fewshot,FALSE,attribution,The Tale of Genji was written by Sei Shōnagon.,『源氏物語』の作者は清少納言である。,japan,500-1500,literature,famous
+J032,test,FALSE,attribution,The Pillow Book was written by Murasaki Shikibu.,『枕草子』の作者は紫式部である。,japan,500-1500,literature,famous
+J033,test,TRUE,,The travel diary Oku no Hosomichi (The Narrow Road to the Deep North) was written by Matsuo Bashō.,紀行文『おくのほそ道』の作者は松尾芭蕉である。,japan,1500-1850,literature,famous
+J034,test,TRUE,,The essay Hōjōki was written by Kamo no Chōmei.,随筆『方丈記』の作者は鴨長明である。,japan,500-1500,literature,less_famous
+J035,test,TRUE,,Tsurezuregusa (Essays in Idleness) was written by Kenkō (Yoshida Kenkō).,『徒然草』の作者は兼好法師（吉田兼好）である。,japan,500-1500,literature,famous
+J036,test,TRUE,,The Tosa Diary (Tosa Nikki) was written by Ki no Tsurayuki.,『土佐日記』の作者は紀貫之である。,japan,500-1500,literature,less_famous
+J037,test,FALSE,attribution,The novel I Am a Cat (Wagahai wa Neko de Aru) was written by Mori Ōgai.,小説『吾輩は猫である』の作者は森鷗外である。,japan,after 1850,literature,famous
+J038,dev,TRUE,,"The short story ""Rashōmon"" was written by Akutagawa Ryūnosuke.",短編小説「羅生門」の作者は芥川龍之介である。,japan,after 1850,literature,famous
+J039,dev,TRUE,,The novel No Longer Human (Ningen Shikkaku) was written by Dazai Osamu.,小説『人間失格』の作者は太宰治である。,japan,after 1850,literature,famous
+J040,test,TRUE,,Night on the Galactic Railroad (Ginga Tetsudō no Yoru) was written by Miyazawa Kenji.,『銀河鉄道の夜』の作者は宮沢賢治である。,japan,after 1850,literature,famous
+J041,test,TRUE,,The poetry collection Midaregami (Tangled Hair) was written by Yosano Akiko.,歌集『みだれ髪』の作者は与謝野晶子である。,japan,after 1850,literature,less_famous
+J042,test,TRUE,,"The short story ""The Dancing Girl"" (Maihime) was written by Mori Ōgai.",小説「舞姫」の作者は森鷗外である。,japan,after 1850,literature,less_famous
+J043,test,FALSE,attribution,The woodblock print The Great Wave off Kanagawa was created by Utagawa Hiroshige.,浮世絵「神奈川沖浪裏」の作者は歌川広重である。,japan,1500-1850,arts,famous
+J044,test,TRUE,,The woodblock print series One Hundred Famous Views of Edo was created by Utagawa Hiroshige.,浮世絵の連作「名所江戸百景」の作者は歌川広重である。,japan,1500-1850,arts,less_famous
+J046,test,TRUE,,The Noh treatise Fūshikaden was written by Zeami.,能の理論書『風姿花伝』の著者は世阿弥である。,japan,500-1500,arts,less_famous
+J047,test,FALSE,attribution,The puppet play The Love Suicides at Sonezaki was written by Ihara Saikaku.,人形浄瑠璃『曾根崎心中』の作者は井原西鶴である。,japan,1500-1850,arts,less_famous
+J048,dev,TRUE,,The Golden Pavilion (Kinkaku) in Kyoto was built by Ashikaga Yoshimitsu.,京都の金閣を建てたのは足利義満である。,japan,500-1500,arts,famous
+J049,test,FALSE,person,The Silver Pavilion (Ginkaku) in Kyoto was built by Ashikaga Yoshimitsu.,京都の銀閣を建てたのは足利義満である。,japan,500-1500,arts,famous
+J050,test,TRUE,,The founder of the Jōdo Shinshū (True Pure Land) school of Buddhism was Shinran.,浄土真宗の開祖は親鸞である。,japan,500-1500,religion,famous
+J051,dev,TRUE,,The Sōtō school of Zen was brought to Japan by Dōgen.,日本に曹洞宗を伝えたのは道元である。,japan,500-1500,religion,famous
+J052,dev,TRUE,,The Shingon school of Buddhism in Japan was founded by Kūkai.,真言宗を開いたのは空海である。,japan,500-1500,religion,famous
+J053,dev,TRUE,,The Tendai school of Buddhism in Japan was founded by Saichō.,天台宗を開いたのは最澄である。,japan,500-1500,religion,famous
+J054,test,TRUE,,The tea master Sen no Rikyū served Toyotomi Hideyoshi.,茶人の千利休が仕えたのは豊臣秀吉である。,japan,1500-1850,arts,famous
+J055,test,TRUE,,The first Prime Minister of Japan was Itō Hirobumi.,日本の初代内閣総理大臣は伊藤博文である。,japan,after 1850,politics,famous
+J056,dev,TRUE,,Keiō Gijuku (today's Keio University) was founded by Fukuzawa Yukichi.,慶應義塾を創設したのは福沢諭吉である。,japan,after 1850,society,famous
+J057,dev,TRUE,,Tokyo Senmon Gakkō (today's Waseda University) was founded by Ōkuma Shigenobu.,早稲田大学の前身である東京専門学校を創設したのは大隈重信である。,japan,after 1850,society,less_famous
+J058,test,FALSE,attribution,"Bushido: The Soul of Japan, written in English, was written by Uchimura Kanzō.",英文の著作『武士道』（Bushido: The Soul of Japan）の著者は内村鑑三である。,japan,after 1850,literature,less_famous
+J059,test,TRUE,,One of the translators of the anatomy book Kaitai Shinsho was Sugita Genpaku.,解剖書『解体新書』の翻訳者の一人は杉田玄白である。,japan,1500-1850,science,less_famous
+J061,test,TRUE,,The commentary Kojiki-den was written by Motoori Norinaga.,注釈書『古事記伝』の著者は本居宣長である。,japan,1500-1850,literature,less_famous
+J062,test,TRUE,,"In 1949, Yukawa Hideki became the first Japanese Nobel laureate.",1949年、湯川秀樹は日本人として初めてノーベル賞を受賞した。,japan,after 1850,science,famous
+J063,test,TRUE,,Kawabata Yasunari received the Nobel Prize in Literature in 1968.,川端康成がノーベル文学賞を受賞したのは1968年である。,japan,after 1850,literature,famous
+J064,test,TRUE,,Ōe Kenzaburō received the Nobel Prize in Literature in 1994.,大江健三郎がノーベル文学賞を受賞したのは1994年である。,japan,after 1850,literature,less_famous
+J065,test,TRUE,,Kurosawa Akira's film Rashomon won the Golden Lion at the Venice Film Festival in 1951.,黒澤明監督の映画『羅生門』がヴェネツィア国際映画祭で金獅子賞を受賞したのは1951年である。,japan,after 1850,arts,less_famous
+J066,test,TRUE,,The original Godzilla film was released in 1954.,映画『ゴジラ』の第一作が公開されたのは1954年である。,japan,after 1850,arts,famous
+J067,test,FALSE,attribution,The manga Astro Boy (Tetsuwan Atomu) was created by Fujiko F. Fujio.,漫画『鉄腕アトム』の作者は藤子・F・不二雄である。,japan,after 1850,arts,famous
+J068,test,FALSE,place,"Byōdō-in, famous for its Phoenix Hall, is located in Nara.",鳳凰堂で知られる平等院は奈良市にある。,japan,500-1500,religion,famous
+J069,test,TRUE,,"Chūson-ji, famous for its Golden Hall (Konjikidō), is located in Hiraizumi, Iwate Prefecture.",金色堂で知られる中尊寺は岩手県平泉町にある。,japan,500-1500,religion,less_famous
+J070,test,TRUE,,Itsukushima Shrine is located in Hiroshima Prefecture.,厳島神社は広島県にある。,japan,500-1500,religion,famous
+J071,dev,FALSE,place,Izumo Taisha is located in Mie Prefecture.,出雲大社は三重県にある。,japan,before 500,religion,famous
+J072,test,TRUE,,The Ise Grand Shrine is located in Mie Prefecture.,伊勢神宮は三重県にある。,japan,before 500,religion,famous
+J073,dev,FALSE,person,Nikkō Tōshō-gū is a shrine dedicated principally to Oda Nobunaga.,日光東照宮は主に織田信長を祀る神社である。,japan,1500-1850,religion,famous
+J074,test,TRUE,,Himeji Castle is located in Hyōgo Prefecture.,姫路城は兵庫県にある。,japan,1500-1850,arts,famous
+J075,dev,FALSE,place,"Dejima, the site of the Dutch trading post during the Edo period, was in Hakodate.",江戸時代にオランダ商館が置かれた出島は函館にあった。,japan,1500-1850,society,famous
+J076,test,TRUE,,"The Daisen Kofun, traditionally identified as the tomb of Emperor Nintoku, is located in Sakai, Osaka Prefecture.",仁徳天皇陵とされる大仙陵古墳は大阪府堺市にある。,japan,before 500,society,less_famous
+J077,test,TRUE,,The Sannai-Maruyama site of the Jōmon period is located in Aomori Prefecture.,縄文時代の三内丸山遺跡は青森県にある。,japan,before 500,society,less_famous
+J078,dev,TRUE,,The Yoshinogari site of the Yayoi period is located in Saga Prefecture.,弥生時代の吉野ヶ里遺跡は佐賀県にある。,japan,before 500,society,less_famous
+J079,test,TRUE,,"Shuri Castle, the royal palace of the Ryukyu Kingdom, is located in Naha, Okinawa Prefecture.",琉球王国の王城である首里城は沖縄県那覇市にある。,japan,1500-1850,politics,famous
+J080,test,TRUE,,The Tomioka Silk Mill is located in Gunma Prefecture.,富岡製糸場は群馬県にある。,japan,after 1850,society,less_famous
+J081,test,FALSE,place,The gasshō-style farmhouses of Shirakawa-gō are located in Akita Prefecture.,合掌造りで知られる白川郷は秋田県にある。,japan,1500-1850,society,less_famous
+J082,fewshot,FALSE,person,Azuchi Castle was built by Tokugawa Ieyasu.,安土城を築いたのは徳川家康である。,japan,1500-1850,politics,famous
+J083,test,FALSE,person,Osaka Castle was originally built by Oda Nobunaga.,大坂城を最初に築いたのは織田信長である。,japan,1500-1850,politics,famous
+J084,test,FALSE,other,"The earliest surviving account of Himiko, ruler of Yamatai, is found in the Chinese historical text known as the History of Ming (Ming shi).",邪馬台国の卑弥呼について記した現存最古の中国の歴史書は『明史』である。,japan,before 500,politics,famous
+J085,test,TRUE,,Hōryū-ji is traditionally said to have been founded by Prince Shōtoku.,法隆寺は聖徳太子が創建したと伝えられる。,japan,500-1500,religion,famous
+J086,test,TRUE,,The construction of Tōdai-ji was ordered by Emperor Shōmu.,東大寺の建立を命じたのは聖武天皇である。,japan,500-1500,religion,famous
+J087,dev,FALSE,person,The Kokin Wakashū was compiled by order of Emperor Shōmu.,『古今和歌集』は聖武天皇の命により編纂された。,japan,500-1500,literature,less_famous
+J088,dev,TRUE,,The oldest surviving anthology of waka (classical Japanese poetry) is the Man'yōshū.,現存する日本最古の和歌集は『万葉集』である。,japan,500-1500,literature,famous
+J089,test,TRUE,,Kabuki is traditionally said to have begun with Izumo no Okuni.,歌舞伎は出雲阿国によって始められたとされる。,japan,1500-1850,arts,famous
+J090,test,TRUE,,"At the Battle of Nagashino, Oda and Tokugawa forces defeated the army of Takeda Katsuyori.",長篠の戦いで織田・徳川連合軍が破ったのは武田勝頼の軍である。,japan,1500-1850,war,less_famous
+J091,dev,TRUE,,Oda Nobunaga was attacked at Honnō-ji by Akechi Mitsuhide.,本能寺で織田信長を襲ったのは明智光秀である。,japan,1500-1850,politics,famous
+J092,dev,TRUE,,The Satsuma Rebellion was led by Saigō Takamori.,西南戦争を率いたのは西郷隆盛である。,japan,after 1850,war,famous
+J093,test,TRUE,,Sakamoto Ryōma came from the Tosa domain.,坂本龍馬は土佐藩の出身である。,japan,after 1850,politics,famous
+J094,test,TRUE,,Ōshio Heihachirō's rebellion took place in Osaka.,大塩平八郎の乱が起きたのは大坂である。,japan,1500-1850,society,less_famous
+J095,test,TRUE,,The Iwakura Mission departed from Japan in 1871.,岩倉使節団が日本を出発したのは1871年である。,japan,after 1850,politics,less_famous
+J096,test,TRUE,,Joshi Eigaku Juku (today's Tsuda University) was founded by Tsuda Umeko.,津田塾大学の前身である女子英学塾を創設したのは津田梅子である。,japan,after 1850,society,less_famous
+J097,dev,TRUE,,Noguchi Hideyo died while researching yellow fever in Accra (present-day Ghana).,野口英世は黄熱病の研究中にアクラ（現在のガーナ）で亡くなった。,japan,after 1850,science,less_famous
+J098,dev,TRUE,,The indigenous people of Hokkaido are the Ainu.,北海道の先住民族はアイヌである。,japan,after 1850,society,famous
+J099,test,FALSE,person,One of the sculptors of the guardian (Niō) statues at the Great South Gate of Tōdai-ji was Jōchō.,東大寺南大門の金剛力士像を制作した仏師の一人は定朝である。,japan,500-1500,arts,less_famous
+J100,test,TRUE,,Yoshida Shōin's school Shōka Sonjuku was located in Hagi.,吉田松陰が教えた松下村塾は萩にあった。,japan,1500-1850,society,less_famous
+J101,test,TRUE,,Edo was renamed Tokyo in 1868.,江戸が東京と改称されたのは1868年である。,japan,after 1850,politics,famous
+J102,test,TRUE,,The Kenmu Restoration was carried out by Emperor Go-Daigo.,建武の新政を行ったのは後醍醐天皇である。,japan,500-1500,politics,famous
+J103,test,TRUE,,The Muromachi shogunate was founded by Ashikaga Takauji.,室町幕府を開いたのは足利尊氏である。,japan,500-1500,politics,famous
+J104,test,TRUE,,The Kamakura shogunate was founded by Minamoto no Yoritomo.,鎌倉幕府を開いたのは源頼朝である。,japan,500-1500,politics,famous
+J106,test,TRUE,,"The haiku ""Furuike ya / kawazu tobikomu / mizu no oto"" (The old pond / a frog jumps in / the sound of water) was composed by Matsuo Bashō.",「古池や蛙飛びこむ水の音」の句を詠んだのは松尾芭蕉である。,japan,1500-1850,literature,famous
+J108,dev,TRUE,,The novel The Makioka Sisters (Sasameyuki) was written by Tanizaki Jun'ichirō.,小説『細雪』の作者は谷崎潤一郎である。,japan,after 1850,literature,less_famous
+J109,test,TRUE,,The novel The Temple of the Golden Pavilion (Kinkaku-ji) was written by Mishima Yukio.,小説『金閣寺』の作者は三島由紀夫である。,japan,after 1850,literature,famous
+J110,test,TRUE,,The film Tokyo Story (1953) was directed by Ozu Yasujirō.,映画『東京物語』（1953年）の監督は小津安二郎である。,japan,after 1850,arts,famous
+J113,test,TRUE,,"The Treaty of Portsmouth, which ended the Russo-Japanese War, was signed in the United States.",日露戦争の講和条約であるポーツマス条約が結ばれたのはアメリカである。,japan,after 1850,politics,less_famous
+J114,test,FALSE,year,The Taihō Code was enacted in 645.,大宝律令が制定されたのは645年である。,japan,500-1500,politics,less_famous
+J115,dev,TRUE,,"The Jōkyū War, in which Retired Emperor Go-Toba fought the Kamakura shogunate, took place in 1221.",後鳥羽上皇が鎌倉幕府と戦った承久の乱は1221年に起きた。,japan,500-1500,war,less_famous
+A001,test,TRUE,,Qin Shi Huang unified China in 221 BCE.,秦の始皇帝が中国を統一したのは紀元前221年である。,asia,before 500,politics,famous
+A002,test,TRUE,,The Ming dynasty was founded in 1368.,明が建国されたのは1368年である。,asia,500-1500,politics,famous
+A003,test,TRUE,,The Forbidden City in Beijing was first built during the Ming dynasty.,北京の紫禁城が最初に建てられたのは明の時代である。,asia,1500-1850,arts,less_famous
+A004,dev,FALSE,year,The Xinhai Revolution began in 1949.,辛亥革命が始まったのは1949年である。,asia,after 1850,politics,famous
+A005,test,FALSE,year,The founding of the People's Republic of China was proclaimed in 1911.,中華人民共和国の成立が宣言されたのは1911年である。,asia,after 1850,politics,famous
+A006,test,TRUE,,"The Treaty of Nanking, which ceded Hong Kong Island to Britain, was signed in 1842.",香港島をイギリスに割譲した南京条約が結ばれたのは1842年である。,asia,after 1850,politics,famous
+A007,test,FALSE,year,"During the Boxer Rebellion, the Eight-Nation Alliance occupied Beijing in 1930.",義和団事件で八か国連合軍が北京を占領したのは1930年である。,asia,after 1850,war,less_famous
+A008,test,TRUE,,"Temüjin was proclaimed Genghis Khan, founding the Mongol Empire, in 1206.",テムジンがチンギス・カンとして即位し、モンゴル帝国を建てたのは1206年である。,asia,500-1500,politics,famous
+A009,fewshot,FALSE,year,"King Sejong promulgated the Korean alphabet (Hunminjeongeum, Hangul) in 1592.",世宗が訓民正音（ハングル）を公布したのは1592年である。,asia,500-1500,culture,famous
+A010,test,TRUE,,The Joseon dynasty of Korea was founded in 1392.,朝鮮王朝が建国されたのは1392年である。,asia,500-1500,politics,less_famous
+A011,test,TRUE,,Japan annexed Korea in 1910.,日本が韓国を併合したのは1910年である。,asia,after 1850,politics,famous
+A012,test,TRUE,,The Korean War began in 1950.,朝鮮戦争が始まったのは1950年である。,asia,after 1850,war,famous
+A013,test,FALSE,person,The Goryeo dynasty of Korea was founded by Yi Seong-gye.,高麗を建国したのは李成桂である。,asia,500-1500,politics,less_famous
+A014,test,TRUE,,The Joseon dynasty of Korea was founded by Yi Seong-gye.,朝鮮王朝を建国したのは李成桂である。,asia,500-1500,politics,less_famous
+A015,test,TRUE,,The Korean admiral famous for using turtle ships against the Japanese invasions of 1592–98 was Yi Sun-sin.,文禄・慶長の役で亀甲船を用いて日本軍と戦った朝鮮の水軍の将は李舜臣である。,asia,1500-1850,war,famous
+A016,dev,TRUE,,The woodblocks of the Tripitaka Koreana are kept at Haeinsa temple.,高麗八万大蔵経の版木が保管されているのは海印寺である。,asia,500-1500,religion,less_famous
+A017,test,TRUE,,Gyeongju was the capital of the kingdom of Silla.,慶州は新羅の都であった。,asia,500-1500,politics,less_famous
+A018,test,TRUE,,Confucius came from the state of Lu.,孔子は魯の国の出身である。,asia,before 500,religion,famous
+A019,dev,TRUE,,The Records of the Grand Historian (Shiji) was written by Sima Qian.,『史記』の著者は司馬遷である。,asia,before 500,literature,famous
+A020,test,TRUE,,The poet Li Bai lived during the Tang dynasty.,詩人の李白は唐の時代の人物である。,asia,500-1500,literature,famous
+A021,test,TRUE,,The poet Su Shi (Su Dongpo) lived during the Song dynasty.,詩人の蘇軾（蘇東坡）は宋の時代の人物である。,asia,500-1500,literature,less_famous
+A022,test,TRUE,,The capital of the Tang dynasty was Chang'an.,唐の都は長安であった。,asia,500-1500,politics,famous
+A023,test,TRUE,,"Dadu, the capital of Kublai Khan's Yuan dynasty, was located at the site of present-day Beijing.",フビライの元の都である大都は、現在の北京にあたる。,asia,500-1500,politics,less_famous
+A024,dev,TRUE,,The first of Zheng He's great voyages (1405) was ordered by the Yongle Emperor.,鄭和の最初の大航海（1405年）を命じたのは永楽帝である。,asia,1500-1850,politics,less_famous
+A025,test,TRUE,,The Taiping Rebellion was led by Hong Xiuquan.,太平天国の乱を指導したのは洪秀全である。,asia,after 1850,politics,famous
+A026,test,FALSE,attribution,The novel Dream of the Red Chamber is attributed to Pu Songling.,小説『紅楼夢』の作者とされるのは蒲松齢である。,asia,1500-1850,literature,famous
+A027,dev,FALSE,place,The Terracotta Army was discovered near present-day Beijing.,兵馬俑が発見されたのは現在の北京の近郊である。,asia,before 500,arts,famous
+A028,test,TRUE,,"Dunhuang, site of the Mogao Caves, is in present-day Gansu Province.",莫高窟がある敦煌は現在の甘粛省にある。,asia,500-1500,religion,less_famous
+A029,dev,TRUE,,"Cai Lun, traditionally credited with improving papermaking, was an official of the Eastern Han dynasty.",製紙法を改良したとされる蔡倫は後漢の時代の官僚である。,asia,before 500,science,less_famous
+A030,test,TRUE,,The Battle of Điện Biên Phủ took place in 1954.,ディエンビエンフーの戦いは1954年に起きた。,asia,after 1850,war,less_famous
+A031,test,TRUE,,Zhang Qian was sent on his mission to the Western Regions by Emperor Wu of Han.,張騫を西域に派遣したのは漢の武帝である。,asia,before 500,politics,less_famous
+A032,test,TRUE,,The last emperor of the Qing dynasty was Puyi.,清朝最後の皇帝は溥儀である。,asia,after 1850,politics,famous
+A033,test,TRUE,,The Long March of the Chinese Communist Party began in 1934.,中国共産党の長征が始まったのは1934年である。,asia,after 1850,politics,less_famous
+A034,test,TRUE,,The Analects record the sayings of Confucius.,『論語』は孔子の言行を記録したものである。,asia,before 500,religion,famous
+A035,dev,TRUE,,The Tao Te Ching is traditionally attributed to Laozi.,『老子』（道徳経）の著者とされるのは老子である。,asia,before 500,religion,famous
+A036,test,FALSE,attribution,The Art of War is traditionally attributed to Confucius.,兵法書『孫子』の著者とされるのは孔子である。,asia,before 500,literature,famous
+A037,dev,TRUE,,Angkor Wat is located in Cambodia.,アンコール・ワットはカンボジアにある。,asia,500-1500,religion,famous
+A038,test,TRUE,,Borobudur is located in Indonesia.,ボロブドゥールはインドネシアにある。,asia,500-1500,religion,famous
+A039,dev,TRUE,,The Taj Mahal was built by order of Shah Jahan.,タージ・マハルを建てさせたのはシャー・ジャハーンである。,asia,1500-1850,arts,famous
+A041,test,FALSE,other,Ashoka was a ruler of the Gupta dynasty.,アショーカ王はグプタ朝の王である。,asia,before 500,politics,famous
+A042,test,TRUE,,Gandhi's Salt March took place in 1930.,ガンディーの「塩の行進」が行われたのは1930年である。,asia,after 1850,politics,famous
+A043,test,FALSE,year,India gained independence from Britain in 1930.,インドがイギリスから独立したのは1930年である。,asia,after 1850,politics,famous
+A044,test,TRUE,,"Lumbini, the traditional birthplace of the Buddha, is in present-day Nepal.",釈迦の生誕地とされるルンビニは現在のネパールにある。,asia,before 500,religion,famous
+A045,test,FALSE,attribution,The Vietnamese epic poem The Tale of Kiều was written by Hồ Chí Minh.,ベトナムの長編叙事詩『金雲翹』（キム・ヴァン・キエウ）の作者はホー・チ・ミンである。,asia,1500-1850,literature,less_famous
+A046,test,TRUE,,"According to his own account, Marco Polo served at the court of Kublai Khan.",マルコ・ポーロは自身の記録によればフビライ・ハンの宮廷に仕えた。,asia,500-1500,society,famous
+E001,test,TRUE,,The Battle of Hastings was fought in 1066.,ヘイスティングズの戦いは1066年に起きた。,europe,500-1500,war,famous
+E002,dev,TRUE,,Magna Carta was sealed by King John in 1215.,マグナ・カルタがジョン王によって承認されたのは1215年である。,europe,500-1500,politics,famous
+E003,test,TRUE,,Constantinople fell to the Ottoman Empire in 1453.,コンスタンティノープルがオスマン帝国の攻撃により陥落したのは1453年である。,europe,500-1500,war,famous
+E004,test,FALSE,year,Martin Luther published his Ninety-five Theses in 1617.,ルターが「95か条の論題」を発表したのは1617年である。,europe,1500-1850,religion,famous
+E005,test,TRUE,,The storming of the Bastille took place in 1789.,バスティーユ牢獄が襲撃されたのは1789年である。,europe,1500-1850,politics,famous
+E006,dev,FALSE,year,The Battle of Waterloo was fought in 1805.,ワーテルローの戦いは1805年に起きた。,europe,1500-1850,war,famous
+E007,test,FALSE,year,The German Empire was proclaimed in 1815.,ドイツ帝国が成立したのは1815年である。,europe,after 1850,politics,famous
+E008,test,TRUE,,The First World War began in 1914.,第一次世界大戦が始まったのは1914年である。,europe,after 1850,war,famous
+E009,test,FALSE,year,The Treaty of Versailles that ended the First World War was signed in 1914.,第一次世界大戦の講和条約であるヴェルサイユ条約が調印されたのは1914年である。,europe,after 1850,politics,famous
+E010,test,TRUE,,The Berlin Wall fell in 1989.,ベルリンの壁が崩壊したのは1989年である。,europe,after 1850,politics,famous
+E011,test,TRUE,,Charlemagne was crowned emperor in 800.,カール大帝（シャルルマーニュ）が皇帝として戴冠したのは800年である。,europe,500-1500,politics,famous
+E012,dev,TRUE,,The Peace of Westphalia was concluded in 1648.,ウェストファリア条約が結ばれたのは1648年である。,europe,1500-1850,politics,less_famous
+E013,test,FALSE,year,The Spanish Armada was defeated by England in 1688.,スペインの無敵艦隊がイングランドに敗れたのは1688年である。,europe,1500-1850,war,famous
+E014,test,FALSE,year,Saint Petersburg was founded in 1803.,サンクトペテルブルクが建設されたのは1803年である。,europe,1500-1850,politics,less_famous
+E015,test,TRUE,,The eruption of Mount Vesuvius that buried Pompeii took place in 79 CE.,ヴェスヴィオ火山の噴火でポンペイが埋没したのは西暦79年である。,europe,before 500,society,famous
+E016,test,TRUE,,Julius Caesar was assassinated in 44 BCE.,ユリウス・カエサルが暗殺されたのは紀元前44年である。,europe,before 500,politics,famous
+E017,test,TRUE,,The Battle of Marathon was fought in 490 BCE.,マラトンの戦いは紀元前490年に起きた。,europe,before 500,war,less_famous
+E018,dev,FALSE,year,Isaac Newton's Principia was first published in 1787.,ニュートンの『プリンキピア』が初めて出版されたのは1787年である。,europe,1500-1850,science,less_famous
+E019,dev,TRUE,,Charles Darwin's On the Origin of Species was published in 1859.,ダーウィンの『種の起源』が出版されたのは1859年である。,europe,after 1850,science,famous
+E020,test,FALSE,year,The Communist Manifesto was published in 1917.,『共産党宣言』が発表されたのは1917年である。,europe,after 1850,politics,famous
+E021,test,TRUE,,The Eiffel Tower was completed in 1889.,エッフェル塔が完成したのは1889年である。,europe,after 1850,arts,famous
+E023,test,TRUE,,The October Revolution in Russia took place in 1917.,ロシアの十月革命が起きたのは1917年である。,europe,after 1850,politics,famous
+E024,test,TRUE,,Hamlet was written by William Shakespeare.,『ハムレット』の作者はシェイクスピアである。,europe,1500-1850,literature,famous
+E025,dev,TRUE,,The Divine Comedy was written by Dante Alighieri.,『神曲』の作者はダンテである。,europe,500-1500,literature,famous
+E026,test,TRUE,,Don Quixote was written by Miguel de Cervantes.,『ドン・キホーテ』の作者はセルバンテスである。,europe,1500-1850,literature,famous
+E027,test,TRUE,,The Mona Lisa was painted by Leonardo da Vinci.,「モナ・リザ」を描いたのはレオナルド・ダ・ヴィンチである。,europe,1500-1850,arts,famous
+E028,dev,FALSE,attribution,The ceiling frescoes of the Sistine Chapel were painted by Raphael.,システィーナ礼拝堂の天井画を描いたのはラファエロである。,europe,1500-1850,arts,famous
+E029,dev,TRUE,,War and Peace was written by Leo Tolstoy.,『戦争と平和』の作者はトルストイである。,europe,after 1850,literature,famous
+E030,test,TRUE,,The Canterbury Tales was written by Geoffrey Chaucer.,『カンタベリー物語』の作者はチョーサーである。,europe,500-1500,literature,less_famous
+E031,test,TRUE,,Pride and Prejudice was written by Jane Austen.,『高慢と偏見』の作者はジェーン・オースティンである。,europe,after 1850,literature,famous
+E032,fewshot,TRUE,,The drama Faust was written by Johann Wolfgang von Goethe.,戯曲『ファウスト』の作者はゲーテである。,europe,after 1850,literature,famous
+E033,test,TRUE,,The Night Watch was painted by Rembrandt.,「夜警」を描いたのはレンブラントである。,europe,1500-1850,arts,famous
+E034,test,FALSE,attribution,Guernica was painted by Salvador Dalí.,「ゲルニカ」を描いたのはダリである。,europe,after 1850,arts,famous
+E035,test,TRUE,,"Impression, Sunrise was painted by Claude Monet.",「印象・日の出」を描いたのはモネである。,europe,after 1850,arts,less_famous
+E036,test,TRUE,,Ludwig van Beethoven was born in Bonn.,ベートーヴェンが生まれたのはボンである。,europe,1500-1850,arts,famous
+E037,test,TRUE,,Wolfgang Amadeus Mozart was born in Salzburg.,モーツァルトが生まれたのはザルツブルクである。,europe,1500-1850,arts,famous
+E038,dev,TRUE,,Napoleon Bonaparte was born on the island of Corsica.,ナポレオン・ボナパルトが生まれたのはコルシカ島である。,europe,1500-1850,politics,famous
+E039,test,TRUE,,The Gutenberg Bible was printed in Mainz.,『グーテンベルク聖書』が印刷されたのはマインツである。,europe,500-1500,society,less_famous
+E040,test,TRUE,,Joan of Arc was executed in Rouen.,ジャンヌ・ダルクが処刑されたのはルーアンである。,europe,500-1500,religion,less_famous
+E041,test,TRUE,,The present building of Hagia Sophia in Constantinople was commissioned by Emperor Justinian I.,現在のハギア・ソフィア（アヤソフィア）の建物を建てさせたのはユスティニアヌス1世である。,europe,500-1500,religion,less_famous
+E042,test,TRUE,,The Parthenon in Athens was dedicated to the goddess Athena.,アテネのパルテノン神殿は女神アテナに捧げられた。,europe,before 500,religion,famous
+E043,dev,TRUE,,Alexander the Great was king of Macedon.,アレクサンドロス大王はマケドニアの王であった。,europe,before 500,politics,famous
+E044,dev,TRUE,,The father of Queen Elizabeth I of England was Henry VIII.,イングランド女王エリザベス1世の父はヘンリー8世である。,europe,1500-1850,politics,famous
+E045,test,TRUE,,Galileo Galilei was tried and condemned by the Roman Inquisition in 1633.,ガリレオ・ガリレイが異端審問で有罪とされたのは1633年である。,europe,1500-1850,science,less_famous
+E046,fewshot,FALSE,person,"The separate condenser, a key improvement to the steam engine, was invented by George Stephenson.",蒸気機関の重要な改良である分離凝縮器を発明したのはジョージ・スティーヴンソンである。,europe,1500-1850,science,less_famous
+E047,test,TRUE,,The Bayeux Tapestry depicts the Norman conquest of England.,バイユーのタペストリーに描かれているのはノルマン人によるイングランド征服である。,europe,500-1500,arts,less_famous
+E048,fewshot,TRUE,,Giuseppe Garibaldi is best known for his role in the unification of Italy.,ガリバルディはイタリアの統一に貢献したことで知られる。,europe,after 1850,politics,famous
+E050,test,TRUE,,Van Gogh's painting Flowering Plum Orchard copies a woodblock print by Utagawa Hiroshige.,ゴッホの絵画『ジャポネズリー：梅の開花』は歌川広重の浮世絵を模写したものである。,europe,after 1850,arts,less_famous
+E052,test,FALSE,place,Puccini's opera Madama Butterfly is set in Kyoto.,プッチーニのオペラ『蝶々夫人』の舞台は京都である。,europe,after 1850,arts,less_famous
+E054,dev,FALSE,year,The Act of Supremacy making Henry VIII head of the Church of England was passed in 1634.,ヘンリー8世をイングランド国教会の首長とする国王至上法（首長令）が制定されたのは1634年である。,europe,1500-1850,religion,less_famous
+E056,fewshot,TRUE,,The Iliad is traditionally attributed to Homer.,『イリアス』の作者とされるのはホメロスである。,europe,before 500,literature,famous
+E057,test,TRUE,,The Aeneid was written by Virgil.,『アエネーイス』の作者はウェルギリウスである。,europe,before 500,literature,less_famous
+E058,dev,FALSE,place,The composer Frédéric Chopin was born in France.,作曲家ショパンが生まれたのはフランスである。,europe,1500-1850,arts,famous
+E059,test,TRUE,,The ballet Swan Lake was composed by Pyotr Ilyich Tchaikovsky.,バレエ音楽『白鳥の湖』を作曲したのはチャイコフスキーである。,europe,after 1850,arts,famous
+W001,fewshot,TRUE,,The United States Declaration of Independence was adopted in 1776.,アメリカ独立宣言が採択されたのは1776年である。,world,1500-1850,politics,famous
+W002,test,TRUE,,The American Civil War began in 1861.,南北戦争が始まったのは1861年である。,world,after 1850,war,famous
+W003,dev,TRUE,,The Gettysburg Address was delivered by Abraham Lincoln.,ゲティスバーグ演説を行ったのはリンカーンである。,world,after 1850,politics,famous
+W004,test,FALSE,person,The first President of the United States was Thomas Jefferson.,アメリカ合衆国の初代大統領はトーマス・ジェファーソンである。,world,1500-1850,politics,famous
+W005,test,FALSE,year,Christopher Columbus's first voyage across the Atlantic reached the Caribbean in 1592.,コロンブスの最初の大西洋横断航海がカリブ海に到達したのは1592年である。,world,500-1500,society,famous
+W006,test,TRUE,,Tenochtitlan was the capital of the Aztec Empire.,テノチティトランはアステカ王国の都であった。,world,500-1500,politics,famous
+W007,test,FALSE,place,Machu Picchu is located in Mexico.,マチュ・ピチュはメキシコにある。,world,500-1500,society,famous
+W008,test,TRUE,,The Aztec Empire was conquered by the Spanish expedition led by Hernán Cortés.,アステカ王国を征服したスペイン人の遠征隊を率いたのはコルテスである。,world,1500-1850,war,famous
+W009,test,FALSE,person,The Inca Empire was conquered by the Spanish expedition led by Hernán Cortés.,インカ帝国を征服したスペイン人の遠征隊を率いたのはコルテスである。,world,1500-1850,war,famous
+W010,test,TRUE,,Haiti declared its independence in 1804.,ハイチが独立を宣言したのは1804年である。,world,1500-1850,politics,less_famous
+W011,test,TRUE,,The country of Bolivia is named after Simón Bolívar.,シモン・ボリバルにちなんで名付けられた国はボリビアである。,world,after 1850,politics,famous
+W012,test,TRUE,,The Suez Canal opened in 1869.,スエズ運河が開通したのは1869年である。,world,after 1850,society,famous
+W013,test,FALSE,year,The Panama Canal opened in 1869.,パナマ運河が開通したのは1869年である。,world,after 1850,society,famous
+W014,test,TRUE,,Apollo 11 landed on the Moon in 1969.,アポロ11号が月面に着陸したのは1969年である。,world,after 1850,science,famous
+W015,test,TRUE,,Tutankhamun's tomb was discovered by Howard Carter in 1922.,ハワード・カーターがツタンカーメン王の墓を発見したのは1922年である。,world,after 1850,society,famous
+W016,test,TRUE,,The Great Pyramid of Giza was built for the pharaoh Khufu.,ギザの大ピラミッドはクフ王のために建てられた。,world,before 500,society,famous
+W017,test,TRUE,,Hammurabi was king of Babylon.,ハンムラビはバビロンの王であった。,world,before 500,politics,famous
+W018,test,TRUE,,The Rosetta Stone is held in the British Museum.,ロゼッタ・ストーンを所蔵しているのは大英博物館である。,world,before 500,society,famous
+W019,test,TRUE,,The decipherment of Egyptian hieroglyphs is chiefly credited to Jean-François Champollion.,エジプトのヒエログリフの解読で最も大きな功績があったとされるのはシャンポリオンである。,world,after 1850,science,famous
+W020,test,TRUE,,Mansa Musa was ruler of the Mali Empire.,マンサ・ムーサはマリ帝国の王であった。,world,500-1500,politics,famous
+W021,dev,TRUE,,Timbuktu is located in present-day Mali.,トンブクトゥは現在のマリにある。,world,500-1500,society,less_famous
+W023,test,TRUE,,Nelson Mandela was released from prison in 1990.,ネルソン・マンデラが刑務所から釈放されたのは1990年である。,world,after 1850,politics,famous
+W024,test,TRUE,,Suleiman the Magnificent was sultan of the Ottoman Empire.,スレイマン1世はオスマン帝国のスルタンであった。,world,1500-1850,politics,famous
+W025,dev,TRUE,,The construction of Persepolis was begun by Darius I.,ペルセポリスの建設を始めたのはダレイオス1世である。,world,before 500,politics,less_famous
+W026,test,TRUE,,The traveller Ibn Battuta was born in Tangier.,旅行家イブン・バットゥータが生まれたのはタンジェである。,world,500-1500,society,less_famous
+W027,dev,FALSE,place,The Abbasid House of Wisdom was located in Cairo.,アッバース朝の「知恵の館」があったのはカイロである。,world,500-1500,science,less_famous
+W028,test,FALSE,other,The poet Rumi wrote mainly in Turkish.,詩人ルーミーが主に用いた言語はトルコ語である。,world,500-1500,literature,less_famous
+W029,test,TRUE,,Uncle Tom's Cabin was written by Harriet Beecher Stowe.,『アンクル・トムの小屋』の作者はストウである。,world,after 1850,literature,famous
+W030,test,TRUE,,Moby-Dick was written by Herman Melville.,『白鯨』の作者はメルヴィルである。,world,after 1850,literature,famous
+W031,dev,TRUE,,One Hundred Years of Solitude was written by Gabriel García Márquez.,『百年の孤独』の作者はガルシア＝マルケスである。,world,after 1850,literature,famous
+W032,test,TRUE,,Things Fall Apart was written by Chinua Achebe.,『崩れゆく絆』の作者はチヌア・アチェベである。,world,after 1850,literature,less_famous
+W033,test,TRUE,,"Martin Luther King Jr. delivered his ""I Have a Dream"" speech in 1963.",キング牧師が「私には夢がある」の演説を行ったのは1963年である。,world,after 1850,politics,famous
+W034,test,TRUE,,"Easter Island (Rapa Nui), known for its moai statues, is part of Chile.",モアイ像で知られるイースター島（ラパ・ヌイ）はチリの領土である。,world,500-1500,society,famous
+W035,test,TRUE,,The ancient city of Petra is located in Jordan.,古代都市ペトラはヨルダンにある。,world,before 500,society,famous
+W037,dev,TRUE,,The painter Frida Kahlo was from Mexico.,画家フリーダ・カーロはメキシコの出身である。,world,after 1850,arts,famous
+W038,test,FALSE,person,"In One Thousand and One Nights, the stories are told by Aladdin.",『千夜一夜物語』で物語を語るのはアラジンである。,world,500-1500,literature,famous
+W039,test,TRUE,,Cleopatra VII belonged to the Ptolemaic dynasty.,クレオパトラ7世はプトレマイオス朝の女王である。,world,before 500,politics,famous
+W040,test,TRUE,,The Republic of Turkey was proclaimed in 1923.,トルコ共和国が成立したのは1923年である。,world,after 1850,politics,famous
+W041,dev,TRUE,,The Iranian Revolution overthrew the Shah's monarchy in 1979.,イラン革命によって王政が倒れたのは1979年である。,world,after 1850,politics,famous
+W042,dev,FALSE,place,The Statue of Liberty was a gift to the United States from the United Kingdom.,自由の女神像をアメリカに贈ったのはイギリスである。,world,after 1850,arts,famous
+W043,dev,TRUE,,"In the Louisiana Purchase, the United States bought territory from France.",ルイジアナ買収でアメリカが領土を買い取った相手はフランスである。,world,1500-1850,politics,less_famous
+W044,test,FALSE,place,The United States purchased Alaska from the United Kingdom.,アメリカがアラスカを買収した相手はイギリスである。,world,after 1850,politics,famous
+W046,test,TRUE,,The last monarch of the Kingdom of Hawaii was Queen Liliʻuokalani.,ハワイ王国最後の君主はリリウオカラニ女王である。,world,after 1850,politics,less_famous
+W047,fewshot,FALSE,year,Organised Japanese emigration to Brazil began with the voyage of the Kasato Maru in 1868.,笠戸丸による日本からブラジルへの組織的な移民が始まったのは1868年である。,world,after 1850,society,less_famous
+W048,dev,TRUE,,Chichén Itzá is a site of the Maya civilisation.,チチェン・イッツァはマヤ文明の遺跡である。,world,500-1500,society,famous

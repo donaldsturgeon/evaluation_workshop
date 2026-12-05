@@ -1,0 +1,201 @@
+id,direction,difficulty,source,reference
+EJ001,en-ja,easy,The French Revolution began in 1789.,フランス革命は1789年に始まった。
+EJ002,en-ja,easy,Rome was the capital of the Roman Empire.,ローマはローマ帝国の首都であった。
+EJ003,en-ja,easy,Columbus reached the Americas in 1492.,コロンブスは1492年にアメリカ大陸に到達した。
+EJ004,en-ja,easy,The First World War ended in 1918.,第一次世界大戦は1918年に終わった。
+EJ005,en-ja,easy,Napoleon was defeated at the Battle of Waterloo.,ナポレオンはワーテルローの戦いで敗れた。
+EJ006,en-ja,easy,The Berlin Wall fell in 1989.,ベルリンの壁は1989年に崩壊した。
+EJ007,en-ja,easy,Queen Victoria ruled Britain for more than sixty years.,ヴィクトリア女王は60年以上にわたってイギリスを統治した。
+EJ008,en-ja,easy,The ancient Egyptians built the pyramids.,古代エジプト人はピラミッドを建設した。
+EJ009,en-ja,easy,Gutenberg introduced printing with movable type to Europe.,グーテンベルクはヨーロッパに活版印刷を導入した。
+EJ010,en-ja,easy,The United States declared independence in 1776.,アメリカ合衆国は1776年に独立を宣言した。
+EJ011,en-ja,easy,Julius Caesar was assassinated in 44 BC.,ユリウス・カエサルは紀元前44年に暗殺された。
+EJ012,en-ja,easy,The Silk Road connected China and the Mediterranean world.,シルクロードは中国と地中海世界を結んでいた。
+EJ013,en-ja,easy,Marco Polo was a merchant from Venice.,マルコ・ポーロはヴェネツィア出身の商人であった。
+EJ014,en-ja,easy,The Second World War began in 1939.,第二次世界大戦は1939年に始まった。
+EJ015,en-ja,easy,Abraham Lincoln was the sixteenth president of the United States.,エイブラハム・リンカーンはアメリカ合衆国の第16代大統領であった。
+EJ016,en-ja,easy,The Black Death killed millions of people in Europe.,黒死病はヨーロッパで何百万人もの命を奪った。
+EJ017,en-ja,easy,Alexander the Great was born in Macedonia.,アレクサンドロス大王はマケドニアで生まれた。
+EJ018,en-ja,easy,The Russian Revolution took place in 1917.,ロシア革命は1917年に起こった。
+EJ019,en-ja,easy,Cleopatra VII was the last ruler of the Ptolemaic dynasty of Egypt.,クレオパトラ7世はエジプトのプトレマイオス朝最後の君主であった。
+EJ020,en-ja,easy,The Ottoman army captured Constantinople in 1453.,オスマン帝国軍は1453年にコンスタンティノープルを攻略した。
+EJ021,en-ja,easy,India became independent from Britain in 1947.,インドは1947年にイギリスから独立した。
+EJ022,en-ja,easy,The Great Wall of China was built over many centuries.,万里の長城は何世紀にもわたって築かれた。
+EJ023,en-ja,easy,Martin Luther was a German monk and theologian.,マルティン・ルターはドイツの修道士であり神学者であった。
+EJ024,en-ja,easy,The Titanic sank in the Atlantic Ocean in 1912.,タイタニック号は1912年に大西洋で沈没した。
+EJ025,en-ja,easy,The Meiji Restoration took place in 1868.,明治維新は1868年に起こった。
+EJ026,en-ja,easy,Genghis Khan founded the Mongol Empire.,チンギス・ハンはモンゴル帝国を建国した。
+EJ027,en-ja,easy,The Suez Canal opened in 1869.,スエズ運河は1869年に開通した。
+EJ028,en-ja,easy,Athens and Sparta were city-states of ancient Greece.,アテネとスパルタは古代ギリシアの都市国家であった。
+EJ029,en-ja,easy,Nelson Mandela became president of South Africa in 1994.,ネルソン・マンデラは1994年に南アフリカの大統領に就任した。
+EJ030,en-ja,easy,The Industrial Revolution began in Britain.,産業革命はイギリスで始まった。
+EJ031,en-ja,easy,Joan of Arc was burned at the stake in 1431.,ジャンヌ・ダルクは1431年に火刑に処された。
+EJ032,en-ja,easy,The Aztec capital was Tenochtitlan.,アステカの都はテノチティトランであった。
+EJ033,en-ja,easy,Peter the Great founded the city of St Petersburg.,ピョートル大帝はサンクトペテルブルクの街を建設した。
+EJ034,en-ja,easy,The Korean War began in 1950.,朝鮮戦争は1950年に始まった。
+EJ035,en-ja,easy,King John agreed to the Magna Carta in 1215.,ジョン王は1215年にマグナ・カルタを承認した。
+EJ036,en-ja,medium,"After the fall of the Western Roman Empire in 476, the eastern half of the empire survived for almost a thousand years.",476年に西ローマ帝国が滅亡した後も、帝国の東半分はほぼ千年にわたって存続した。
+EJ037,en-ja,medium,The printing press made books cheaper and helped new ideas spread quickly across Europe.,印刷機は書物を安価にし、新しい思想がヨーロッパ中に急速に広まるのを助けた。
+EJ038,en-ja,medium,"In 1517 Martin Luther criticised the sale of indulgences, an act that is often seen as the start of the Reformation.",1517年、マルティン・ルターは贖宥状の販売を批判し、この行為はしばしば宗教改革の始まりとみなされている。
+EJ039,en-ja,medium,The Treaty of Versailles imposed heavy reparations on Germany after the First World War.,ヴェルサイユ条約は、第一次世界大戦後のドイツに重い賠償金を課した。
+EJ040,en-ja,medium,Commodore Perry arrived in Japan in 1853 and demanded that the country open its ports to American ships.,ペリー提督は1853年に日本に来航し、アメリカ船に港を開くよう要求した。
+EJ041,en-ja,medium,"The Mongols twice attempted to invade Japan in the thirteenth century, but both invasions failed.",モンゴル軍は13世紀に二度日本への侵攻を試みたが、いずれも失敗に終わった。
+EJ042,en-ja,medium,"During the Edo period, Japan strictly limited its trade and contact with foreign countries.",江戸時代、日本は外国との貿易や交流を厳しく制限していた。
+EJ043,en-ja,medium,The Atlantic slave trade forcibly carried millions of Africans to the Americas.,大西洋奴隷貿易は、何百万人ものアフリカ人を強制的にアメリカ大陸へ運んだ。
+EJ044,en-ja,medium,The Spanish conquistador Hernán Cortés overthrew the Aztec Empire in 1521.,スペインの征服者エルナン・コルテスは1521年にアステカ帝国を滅ぼした。
+EJ045,en-ja,medium,"The Qin dynasty unified China in 221 BC, but it collapsed only fifteen years later.",秦は紀元前221年に中国を統一したが、わずか15年後に滅亡した。
+EJ046,en-ja,medium,"Although the Hundred Years' War lasted more than a century, the fighting was interrupted by long periods of peace.",百年戦争は1世紀以上続いたが、戦闘は長い平和の期間によって中断された。
+EJ047,en-ja,medium,"The steam engine, improved by James Watt, became the main source of power for factories.",ジェームズ・ワットが改良した蒸気機関は、工場の主要な動力源となった。
+EJ048,en-ja,medium,"In 1492 the Christian kingdoms of Spain conquered Granada, the last Muslim state on the Iberian Peninsula.",1492年、スペインのキリスト教諸王国は、イベリア半島最後のイスラーム国家であったグラナダを征服した。
+EJ049,en-ja,medium,The Opium War ended in 1842 with a treaty that forced China to cede Hong Kong to Britain.,アヘン戦争は1842年、中国に香港をイギリスへ割譲させる条約によって終結した。
+EJ050,en-ja,medium,Mahatma Gandhi led a non-violent movement against British rule in India.,マハトマ・ガンディーは、インドにおけるイギリスの支配に対する非暴力運動を率いた。
+EJ051,en-ja,medium,The Emperor Ashoka promoted Buddhism throughout his empire after a bloody war in Kalinga.,アショーカ王は、カリンガでの血なまぐさい戦争の後、帝国全土に仏教を広めた。
+EJ052,en-ja,medium,The American Civil War was fought between the northern and southern states from 1861 to 1865.,アメリカ南北戦争は、1861年から1865年にかけて北部諸州と南部諸州の間で戦われた。
+EJ053,en-ja,medium,"Mansa Musa, the ruler of Mali, became famous for the wealth he displayed on his pilgrimage to Mecca.",マリの王マンサ・ムーサは、メッカ巡礼の際に見せた富によって有名になった。
+EJ054,en-ja,medium,The Byzantine emperor Justinian ordered Roman law to be collected and organised.,ビザンツ皇帝ユスティニアヌスは、ローマ法を収集し整理するよう命じた。
+EJ055,en-ja,medium,Zheng He commanded a great Chinese fleet that sailed as far as the east coast of Africa.,鄭和は、アフリカ東海岸にまで航海した中国の大艦隊を率いた。
+EJ056,en-ja,medium,"When the Western powers arrived in the nineteenth century, many Asian countries were forced to sign unequal treaties.",19世紀に西洋列強が到来すると、多くのアジア諸国は不平等条約の締結を強いられた。
+EJ057,en-ja,medium,King Sejong of Korea created the Hangul alphabet so that ordinary people could learn to read and write.,朝鮮の世宗は、庶民が読み書きを学べるようにハングルを創製した。
+EJ058,en-ja,medium,"The Crusades began in 1095, when Pope Urban II called on Christians to recover Jerusalem.",十字軍は1095年、教皇ウルバヌス2世がキリスト教徒にエルサレムの奪回を呼びかけたことで始まった。
+EJ059,en-ja,medium,Simón Bolívar helped several South American countries win independence from Spain.,シモン・ボリバルは、南アメリカのいくつかの国がスペインから独立するのを助けた。
+EJ060,en-ja,medium,The Great Depression began with the collapse of the New York stock market in 1929.,世界恐慌は、1929年のニューヨーク株式市場の暴落から始まった。
+EJ061,en-ja,medium,The Tang capital Chang'an was one of the largest cities in the world in the eighth century.,唐の都長安は、8世紀には世界最大級の都市の一つであった。
+EJ062,en-ja,medium,"In 1905 Japan defeated Russia, which surprised many observers in Europe and Asia.",1905年、日本はロシアを破り、ヨーロッパやアジアの多くの観察者を驚かせた。
+EJ063,en-ja,medium,The Rosetta Stone allowed scholars to decipher Egyptian hieroglyphs for the first time.,ロゼッタ・ストーンによって、学者たちは初めてエジプトのヒエログリフを解読できるようになった。
+EJ064,en-ja,medium,Galileo was tried by the Inquisition because he supported the idea that the Earth moves around the Sun.,ガリレオは、地球が太陽の周りを回るという考えを支持したため、異端審問にかけられた。
+EJ065,en-ja,medium,The Inca Empire built a vast network of roads through the Andes mountains.,インカ帝国は、アンデス山脈を貫く広大な道路網を築いた。
+EJ066,en-ja,medium,"After the Second World War, Germany was divided into four occupation zones.",第二次世界大戦後、ドイツは四つの占領地区に分割された。
+EJ067,en-ja,medium,"The Taiping Rebellion, which lasted from 1850 to 1864, cost millions of lives in China.",1850年から1864年まで続いた太平天国の乱は、中国で何百万人もの命を奪った。
+EJ068,en-ja,medium,Catherine the Great expanded the Russian Empire to the south and west.,エカチェリーナ大帝は、ロシア帝国を南と西へ拡大した。
+EJ069,en-ja,medium,"The Edict of Nantes, issued in 1598, granted French Protestants the right to practise their religion.",1598年に発布されたナントの勅令は、フランスのプロテスタントに信仰の権利を認めた。
+EJ070,en-ja,medium,The Ottoman Empire reached the height of its power under Suleiman the Magnificent in the sixteenth century.,オスマン帝国は、16世紀のスレイマン大帝のもとで最盛期を迎えた。
+EJ071,en-ja,hard,Historians still debate whether the fall of the Roman Empire was a sudden catastrophe or a slow transformation that contemporaries barely noticed.,ローマ帝国の滅亡が突然の破局であったのか、それとも同時代の人々がほとんど気づかないほど緩やかな変容であったのかについて、歴史家たちは今なお議論を続けている。
+EJ072,en-ja,hard,"The Peace of Westphalia, which ended the Thirty Years' War in 1648, is often described as the origin of the modern system of sovereign states, although many scholars now regard this view as an oversimplification.",1648年に三十年戦争を終結させたウェストファリア条約は、しばしば近代的な主権国家体制の起源と説明されるが、現在では多くの研究者がこの見方を単純化しすぎたものと考えている。
+EJ073,en-ja,hard,"Far from being a 'dark age', the early medieval period saw monasteries preserve classical learning and new kingdoms take shape across Europe.",中世初期は「暗黒時代」などではなく、修道院が古典の学問を守り伝え、ヨーロッパ各地に新たな王国が形成された時代であった。
+EJ074,en-ja,hard,"Had the storm not scattered the Spanish Armada in 1588, the history of Protestant England might have been very different.",もし1588年に嵐がスペインの無敵艦隊を四散させていなかったら、プロテスタント国家イングランドの歴史は大きく異なっていたかもしれない。
+EJ075,en-ja,hard,"The enclosure of common land drove many English peasants off the fields their families had farmed for generations, and into the growing industrial towns.",共有地の囲い込みによって、多くのイングランドの農民は、一族が何世代にもわたって耕してきた畑を追われ、成長しつつあった工業都市へと流れ込んだ。
+EJ076,en-ja,hard,"In his Gettysburg Address, Lincoln declared that 'government of the people, by the people, for the people, shall not perish from the earth.'",リンカーンはゲティスバーグ演説において、「人民の、人民による、人民のための政治は、この地上から決して滅びることはない」と宣言した。
+EJ077,en-ja,hard,"The so-called 'Scramble for Africa' saw European powers carve up almost the entire continent within a few decades, with little regard for the peoples who lived there.",いわゆる「アフリカ分割」において、ヨーロッパ列強は、そこに暮らす人々のことをほとんど顧みることなく、わずか数十年のうちに大陸のほぼ全域を切り分けた。
+EJ078,en-ja,hard,"Because so few written sources survive from the period, much of what we know about the early Anglo-Saxon kingdoms comes from archaeology.",この時代の文字史料はごくわずかしか残っていないため、初期アングロ・サクソン諸王国について知られていることの多くは考古学に基づいている。
+EJ079,en-ja,hard,"The Meiji government abolished the samurai class's privileges, a reform that provoked several rebellions, the largest of which was led by Saigō Takamori in 1877.",明治政府は武士階級の特権を廃止したが、この改革はいくつもの反乱を引き起こし、その最大のものは1877年に西郷隆盛が率いたものであった。
+EJ080,en-ja,hard,Thucydides claimed that he wrote his history not to win the applause of the moment but as a possession for all time.,トゥキュディデスは、自らの歴史書を、その場かぎりの喝采を得るためではなく、永遠の財産として書いたと主張した。
+EJ081,en-ja,hard,"The Columbian Exchange brought maize and potatoes to the Old World and horses and wheat to the New, but it also carried diseases that devastated the indigenous populations of the Americas.",コロンブス交換は、トウモロコシやジャガイモを旧世界に、馬や小麦を新世界にもたらしたが、同時にアメリカ大陸の先住民に壊滅的な打撃を与えた疫病も運んだ。
+EJ082,en-ja,hard,Whether the Industrial Revolution improved or worsened the living standards of ordinary workers in its first decades remains one of the most contested questions in economic history.,産業革命がその最初の数十年間に一般の労働者の生活水準を向上させたのか悪化させたのかは、経済史において最も論争の多い問題の一つであり続けている。
+EJ083,en-ja,hard,"The Domesday Book, compiled on the orders of William the Conqueror in 1086, recorded who held each piece of land in England and what it was worth.",1086年にウィリアム征服王の命令で編纂されたドゥームズデイ・ブックは、イングランドの各土地を誰が保有し、どれほどの価値があるかを記録した。
+EJ084,en-ja,hard,Bismarck is said to have remarked that the great questions of the day would be decided not by speeches and majority votes but by iron and blood.,ビスマルクは、当代の重大な問題は演説や多数決によってではなく、鉄と血によって決せられると述べたと伝えられる。
+EJ085,en-ja,hard,The Partition of India in 1947 uprooted more than ten million people and led to communal violence in which hundreds of thousands died.,1947年のインド・パキスタン分離独立は1000万人以上の人々を故郷から追いやり、数十万人が命を落とす宗教対立の暴力を招いた。
+EJ086,en-ja,hard,"Under the sankin-kōtai system, feudal lords had to spend alternate years in Edo, which drained their finances and kept them under the shogun's eye.",参勤交代の制度のもとで、大名は一年おきに江戸で過ごさなければならず、そのことが彼らの財政を圧迫し、将軍の監視下に置くことにもなった。
+EJ087,en-ja,hard,The Magna Carta was less a declaration of universal liberty than a practical settlement between a king short of money and his rebellious barons.,マグナ・カルタは、普遍的な自由の宣言というよりも、資金に窮した王と反乱を起こした諸侯との間の現実的な取り決めであった。
+EJ088,en-ja,hard,"When the Qing court finally abolished the civil service examinations in 1905, it swept away a system that had shaped Chinese society for over a thousand years.",清朝が1905年についに科挙を廃止したとき、千年以上にわたって中国社会を形づくってきた制度が一掃された。
+EJ089,en-ja,hard,"Oral traditions, long dismissed by historians as unreliable, are now treated as valuable evidence for the history of societies that left few written records.",口承伝承は、長らく歴史家から信頼できないものとして退けられてきたが、現在では文字記録をほとんど残さなかった社会の歴史を知るための貴重な証拠として扱われている。
+EJ090,en-ja,hard,"The Marshall Plan poured billions of dollars into Western Europe, partly to rebuild shattered economies and partly to contain the spread of communism.",マーシャル・プランは、荒廃した経済を再建するためと、共産主義の拡大を封じ込めるための両面から、数十億ドルを西ヨーロッパに注ぎ込んだ。
+EJ091,en-ja,hard,"It was the Lisbon earthquake of 1755, as much as any philosopher's argument, that shook European confidence in a benevolent and orderly universe.",慈悲深く秩序ある宇宙へのヨーロッパ人の信頼を揺るがしたのは、どの哲学者の議論にも劣らず、1755年のリスボン地震であった。
+EJ092,en-ja,hard,"The Haitian Revolution, the only slave uprising to result in the founding of a state, sent shock waves through every slave-holding society in the Americas.",国家の建設に至った唯一の奴隷反乱であるハイチ革命は、アメリカ大陸のあらゆる奴隷制社会に衝撃を与えた。
+EJ093,en-ja,hard,"Diplomatic historians once relied almost entirely on government archives, whereas today they also draw on letters, diaries and newspapers to understand how decisions were made.",外交史家はかつてほぼ全面的に政府の公文書に依拠していたが、今日では、決定がどのように下されたかを理解するために、書簡や日記、新聞も利用している。
+EJ094,en-ja,hard,"The Black Death may have killed a third or more of Europe's population, and the resulting shortage of labour allowed surviving peasants to demand higher wages.",黒死病はヨーロッパの人口の3分の1以上を死に至らしめたとされ、その結果生じた労働力不足によって、生き残った農民はより高い賃金を要求できるようになった。
+EJ095,en-ja,hard,"Herodotus has been called both the 'Father of History' and the 'Father of Lies', a reminder that the line between record and story was never easy to draw.",ヘロドトスは「歴史の父」とも「嘘の父」とも呼ばれてきたが、それは記録と物語の境界を引くことが決して容易ではなかったことを思い起こさせる。
+EJ096,en-ja,hard,"By the time the Portuguese reached Japan in the 1540s, the country had been torn apart by nearly a century of civil war.",1540年代にポルトガル人が日本に到達したころには、日本はすでに一世紀近くに及ぶ内乱によって引き裂かれていた。
+EJ097,en-ja,hard,"The Congress of Vienna sought to restore the old order in Europe, yet it could not put the genie of nationalism back in the bottle.",ウィーン会議はヨーロッパに旧秩序を回復しようとしたが、いったん解き放たれたナショナリズムを元に戻すことはできなかった。
+EJ098,en-ja,hard,"Cuneiform tablets from Mesopotamia record not only royal decrees but also loans, lawsuits and complaints about poor-quality copper.",メソポタミアの楔形文字粘土板には、王の布告だけでなく、貸借や訴訟、さらには質の悪い銅についての苦情までもが記録されている。
+EJ099,en-ja,hard,"The Glorious Revolution of 1688 is so called because it removed a king with little bloodshed in England, though it was far from bloodless in Ireland and Scotland.",1688年の名誉革命は、イングランドではほとんど流血なしに国王を退位させたことからそう呼ばれるが、アイルランドやスコットランドでは無血とはほど遠かった。
+EJ100,en-ja,hard,What a document leaves unsaid can be as revealing to the historian as what it states.,史料が語らずにいることは、そこに明記されていることと同じくらい、歴史家に多くを教えてくれることがある。
+JE001,ja-en,easy,鎌倉幕府は源頼朝によって開かれた。,The Kamakura shogunate was founded by Minamoto no Yoritomo.
+JE002,ja-en,easy,関ヶ原の戦いは1600年に起こった。,The Battle of Sekigahara took place in 1600.
+JE003,ja-en,easy,奈良の大仏は8世紀に造られた。,The Great Buddha of Nara was built in the eighth century.
+JE004,ja-en,easy,平安京は794年に都となった。,Heian-kyō became the capital in 794.
+JE005,ja-en,easy,徳川家康は江戸幕府を開いた。,Tokugawa Ieyasu founded the Edo shogunate.
+JE006,ja-en,easy,紫式部は『源氏物語』を書いた。,Murasaki Shikibu wrote The Tale of Genji.
+JE007,ja-en,easy,仏教は6世紀に日本に伝わった。,Buddhism was introduced to Japan in the sixth century.
+JE008,ja-en,easy,織田信長は本能寺で亡くなった。,Oda Nobunaga died at Honnō-ji.
+JE009,ja-en,easy,日清戦争は1894年に始まった。,The First Sino-Japanese War began in 1894.
+JE010,ja-en,easy,聖徳太子は法隆寺を建てたと伝えられる。,Prince Shōtoku is said to have built Hōryū-ji.
+JE011,ja-en,easy,江戸は現在の東京である。,Edo is present-day Tokyo.
+JE012,ja-en,easy,豊臣秀吉は大坂城を築いた。,Toyotomi Hideyoshi built Osaka Castle.
+JE013,ja-en,easy,明治天皇は1912年に亡くなった。,Emperor Meiji died in 1912.
+JE014,ja-en,easy,鉄砲は1543年に種子島に伝わった。,Firearms were introduced to Tanegashima in 1543.
+JE015,ja-en,easy,秦の始皇帝は中国を統一した。,The First Emperor of Qin unified China.
+JE016,ja-en,easy,孔子は古代中国の思想家である。,Confucius was a thinker of ancient China.
+JE017,ja-en,easy,日本国憲法は1947年に施行された。,The Constitution of Japan came into effect in 1947.
+JE018,ja-en,easy,足利義満は金閣を建てた。,Ashikaga Yoshimitsu built the Golden Pavilion.
+JE019,ja-en,easy,松尾芭蕉は江戸時代の俳人である。,Matsuo Bashō was a haiku poet of the Edo period.
+JE020,ja-en,easy,関東大震災は1923年に発生した。,The Great Kantō Earthquake occurred in 1923.
+JE021,ja-en,easy,唐の都は長安であった。,The capital of the Tang dynasty was Chang'an.
+JE022,ja-en,easy,大化の改新は645年に始まった。,The Taika Reform began in 645.
+JE023,ja-en,easy,葛飾北斎は有名な浮世絵師である。,Katsushika Hokusai was a famous ukiyo-e artist.
+JE024,ja-en,easy,東京オリンピックは1964年に開かれた。,The Tokyo Olympics were held in 1964.
+JE025,ja-en,easy,ザビエルは日本にキリスト教を伝えた。,Xavier brought Christianity to Japan.
+JE026,ja-en,easy,漢字は中国から日本に伝わった。,Chinese characters came to Japan from China.
+JE027,ja-en,easy,応仁の乱は京都で起こった。,The Ōnin War broke out in Kyoto.
+JE028,ja-en,easy,福沢諭吉は慶應義塾を創設した。,Fukuzawa Yukichi founded Keio Gijuku.
+JE029,ja-en,easy,元は二度日本に攻めてきた。,The Yuan dynasty attacked Japan twice.
+JE030,ja-en,easy,卑弥呼は邪馬台国の女王であった。,Himiko was the queen of Yamatai.
+JE031,ja-en,easy,日露戦争は1905年に終わった。,The Russo-Japanese War ended in 1905.
+JE032,ja-en,easy,沖縄は1972年に日本に返還された。,Okinawa was returned to Japan in 1972.
+JE033,ja-en,easy,藤原道長は平安時代の貴族である。,Fujiwara no Michinaga was an aristocrat of the Heian period.
+JE034,ja-en,easy,高麗は918年に建国された。,Goryeo was founded in 918.
+JE035,ja-en,easy,伊能忠敬は日本全国を測量した。,Inō Tadataka surveyed the whole of Japan.
+JE036,ja-en,medium,平清盛は武士として初めて太政大臣となり、政治の実権を握った。,Taira no Kiyomori became the first warrior to hold the office of chancellor and took control of the government.
+JE037,ja-en,medium,鎖国の間も、長崎の出島ではオランダとの貿易が続けられた。,"Even during the period of national seclusion, trade with the Dutch continued at Dejima in Nagasaki."
+JE038,ja-en,medium,遣唐使は、唐の進んだ制度や文化を日本にもたらした。,The Japanese missions to Tang China brought the advanced institutions and culture of the Tang to Japan.
+JE039,ja-en,medium,豊臣秀吉は全国で検地を行い、農民から武器を取り上げた。,Toyotomi Hideyoshi carried out land surveys throughout the country and confiscated weapons from the peasants.
+JE040,ja-en,medium,1853年にペリーが浦賀に来航すると、幕府は対応に苦慮した。,"When Perry arrived at Uraga in 1853, the shogunate struggled to respond."
+JE041,ja-en,medium,明治政府は廃藩置県を行い、中央集権的な国家の建設を進めた。,"The Meiji government abolished the domains and established prefectures, pushing ahead with the building of a centralised state."
+JE042,ja-en,medium,岩倉使節団は欧米諸国を訪れ、各国の制度や産業を視察した。,The Iwakura Mission visited Europe and the United States and observed the institutions and industries of each country.
+JE043,ja-en,medium,享保の改革を行った徳川吉宗は、庶民の意見を聞くために目安箱を設置した。,"Tokugawa Yoshimune, who carried out the Kyōhō Reforms, set up a petition box to hear the opinions of ordinary people."
+JE044,ja-en,medium,承久の乱で後鳥羽上皇が敗れると、幕府の支配は西日本にも広がった。,"After the retired emperor Go-Toba was defeated in the Jōkyū War, the shogunate's control extended to western Japan as well."
+JE045,ja-en,medium,室町時代には、能や茶の湯など現在に伝わる文化が発展した。,"In the Muromachi period, cultural forms that survive today, such as Noh and the tea ceremony, developed."
+JE046,ja-en,medium,杉田玄白らはオランダ語の解剖書を翻訳し、『解体新書』として出版した。,Sugita Genpaku and his colleagues translated a Dutch anatomy book and published it as Kaitai Shinsho.
+JE047,ja-en,medium,日本は1910年に韓国を併合し、1945年まで植民地として支配した。,Japan annexed Korea in 1910 and ruled it as a colony until 1945.
+JE048,ja-en,medium,鑑真は何度も渡航に失敗し、失明しながらも日本に渡って戒律を伝えた。,"Ganjin failed to make the crossing many times and lost his sight, yet he reached Japan and transmitted the Buddhist precepts."
+JE049,ja-en,medium,戦国時代には、各地の大名が領国の支配を固め、互いに争った。,"In the Warring States period, daimyo in each region consolidated control over their domains and fought one another."
+JE050,ja-en,medium,島原の乱の後、幕府はキリスト教の禁止をいっそう厳しくした。,"After the Shimabara Rebellion, the shogunate enforced the ban on Christianity even more strictly."
+JE051,ja-en,medium,1889年に大日本帝国憲法が発布され、翌年には最初の帝国議会が開かれた。,"The Constitution of the Empire of Japan was promulgated in 1889, and the first Imperial Diet was convened the following year."
+JE052,ja-en,medium,富岡製糸場は、生糸の品質向上と技術者の育成を目的として設立された。,The Tomioka Silk Mill was established to improve the quality of raw silk and to train skilled workers.
+JE053,ja-en,medium,漢の武帝は張騫を西域に派遣し、これが東西交流の道を開くきっかけとなった。,"Emperor Wu of Han sent Zhang Qian to the Western Regions, which helped open the way for exchange between East and West."
+JE054,ja-en,medium,朝鮮通信使は、江戸時代を通じて12回にわたり日本を訪れた。,Korean embassies visited Japan twelve times over the course of the Edo period.
+JE055,ja-en,medium,元禄時代には、上方を中心に町人文化が栄えた。,"In the Genroku era, townspeople's culture flourished, centred on the Kyoto–Osaka region."
+JE056,ja-en,medium,太平洋戦争末期、多くの都市が空襲によって焼け野原となった。,"In the final stage of the Pacific War, many cities were reduced to burnt ruins by air raids."
+JE057,ja-en,medium,戦後の農地改革によって、多くの小作人が自分の土地を持つようになった。,"As a result of the post-war land reform, many tenant farmers came to own their own land."
+JE058,ja-en,medium,隋の煬帝は大運河を建設し、中国の南北を水路で結んだ。,"Emperor Yang of Sui built the Grand Canal, linking the north and south of China by water."
+JE059,ja-en,medium,琉球王国は、中国や日本、東南アジアとの中継貿易によって栄えた。,"The Ryukyu Kingdom prospered through entrepôt trade with China, Japan and Southeast Asia."
+JE060,ja-en,medium,桓武天皇は、仏教勢力の強い奈良を離れ、都を平安京に移した。,"Emperor Kanmu left Nara, where Buddhist institutions were powerful, and moved the capital to Heian-kyō."
+JE061,ja-en,medium,日本は1933年、満州国をめぐる対立から国際連盟を脱退した。,In 1933 Japan withdrew from the League of Nations over the dispute concerning Manchukuo.
+JE062,ja-en,medium,『古事記』と『日本書紀』は、8世紀初めに編纂された日本最古の歴史書である。,"The Kojiki and the Nihon Shoki, compiled in the early eighth century, are the oldest histories of Japan."
+JE063,ja-en,medium,徳川綱吉が出した生類憐みの令は、犬をはじめとする動物の殺生を禁じた。,"The Edicts on Compassion for Living Things issued by Tokugawa Tsunayoshi prohibited the killing of animals, especially dogs."
+JE064,ja-en,medium,ポルトガル船の来航が禁止されたのは1639年のことである。,It was in 1639 that Portuguese ships were banned from coming to Japan.
+JE065,ja-en,medium,高度経済成長期に、日本の国民総生産は世界第2位となった。,"During the period of rapid economic growth, Japan's gross national product became the second largest in the world."
+JE066,ja-en,medium,白村江の戦いで、倭と百済の連合軍は唐と新羅の軍に大敗した。,"At the Battle of Baekgang, the allied forces of Wa and Baekje were heavily defeated by the armies of Tang and Silla."
+JE067,ja-en,medium,明の洪武帝は貧しい農民の出身で、元をモンゴル高原に追いやった。,The Hongwu Emperor of the Ming came from a poor peasant family and drove the Yuan back to the Mongolian Plateau.
+JE068,ja-en,medium,寺子屋では、庶民の子どもたちが読み・書き・そろばんを学んだ。,"At terakoya schools, the children of commoners learned reading, writing and the abacus."
+JE069,ja-en,medium,西南戦争は、明治政府に対する士族の最後にして最大の反乱であった。,The Satsuma Rebellion was the last and largest uprising of former samurai against the Meiji government.
+JE070,ja-en,hard,墾田永年私財法によって、新たに開墾した土地の永久私有が認められた。,The Konden Einen Shizai Law permitted permanent private ownership of newly reclaimed land.
+JE071,ja-en,hard,祇園精舎の鐘の声、諸行無常の響きあり。,The bells of Gion Shōja toll with the sound of the impermanence of all things.
+JE072,ja-en,hard,藤原道長は「この世をば我が世とぞ思ふ望月の欠けたることもなしと思へば」と詠み、一族の栄華を誇った。,"Fujiwara no Michinaga boasted of his family's glory in a poem: ""This world, I feel, is my own, for like the full moon it lacks nothing."""
+JE073,ja-en,hard,御恩と奉公の関係によって、将軍と御家人は土地を仲立ちとして結ばれていた。,"Through the relationship of favour and service, the shogun and his vassals were bound together by means of land."
+JE074,ja-en,hard,「泰平の眠りを覚ます上喜撰たった四杯で夜も寝られず」という狂歌は、黒船来航に慌てる幕府を皮肉ったものである。,"The comic verse ""Jōkisen tea wakes us from our peaceful sleep; just four cups and we cannot sleep at night"" mocked the shogunate's panic at the arrival of the Black Ships."
+JE075,ja-en,hard,荘園の増加は、公地公民を原則とする律令制の土台を次第に掘り崩していった。,"The growth of private estates gradually undermined the foundations of the ritsuryō system, which rested on the principle that all land and people belonged to the state."
+JE076,ja-en,hard,徳川慶喜が大政奉還を行ったのは、朝廷のもとで徳川家の影響力を保とうとしたためだとも言われる。,It is also said that Tokugawa Yoshinobu returned political authority to the emperor because he hoped to preserve the influence of the Tokugawa house under the imperial court.
+JE077,ja-en,hard,江戸時代の百姓一揆は、必ずしも体制の打倒を目指したものではなく、年貢の軽減など具体的な要求を掲げることが多かった。,Peasant uprisings in the Edo period did not necessarily aim to overthrow the regime; they often made concrete demands such as a reduction of the land tax.
+JE078,ja-en,hard,本居宣長は、『古事記』の研究を通じて、儒教や仏教が伝わる以前の日本人の心を明らかにしようとした。,"Through his study of the Kojiki, Motoori Norinaga sought to reveal the Japanese spirit as it was before the arrival of Confucianism and Buddhism."
+JE079,ja-en,hard,史料に書かれていることをそのまま事実と受け取るのではなく、誰が、いつ、何のために書いたのかを問うことが、歴史学の基本である。,"The foundation of historical scholarship is not to accept what a source says as fact, but to ask who wrote it, when, and for what purpose."
+JE080,ja-en,hard,尊王攘夷を唱えていた薩摩藩と長州藩は、外国との戦いに敗れたのち、倒幕へと方針を転換した。,"The Satsuma and Chōshū domains, which had called for revering the emperor and expelling the foreigners, shifted their policy to overthrowing the shogunate after their defeats by foreign forces."
+JE081,ja-en,hard,邪馬台国の所在地をめぐっては、九州説と畿内説が江戸時代以来対立しており、いまだ決着を見ていない。,"As to the location of Yamatai, the Kyushu theory and the Kinai theory have been opposed since the Edo period, and the question has yet to be settled."
+JE082,ja-en,hard,「歴史は勝者によって書かれる」と言われるが、敗者の側に残された記録にこそ、時代の実像が映し出されていることも少なくない。,"It is said that ""history is written by the victors"", yet it is often the records left by the defeated that reflect the true picture of an age."
+JE083,ja-en,hard,一向一揆は、浄土真宗の門徒が信仰によって結びつき、守護大名の支配に抵抗した運動であり、加賀では約百年にわたって自治が続いた。,"The Ikkō uprisings were movements in which followers of Jōdo Shinshū Buddhism, united by their faith, resisted the rule of the provincial lords; in Kaga they maintained self-government for about a hundred years."
+JE084,ja-en,hard,田沼意次は商業を重視する政策を進めたが、賄賂が横行したとして後世の評価は長く厳しいものであった。,"Tanuma Okitsugu pursued policies that emphasised commerce, but posterity long judged him harshly on the grounds that bribery was rampant."
+JE085,ja-en,hard,日米修好通商条約は、領事裁判権を認め、関税自主権を欠くという点で、日本にとって不平等な条約であった。,The Treaty of Amity and Commerce between Japan and the United States was unequal for Japan in that it granted consular jurisdiction and denied Japan tariff autonomy.
+JE086,ja-en,hard,福沢諭吉は『学問のすゝめ』の冒頭に「天は人の上に人を造らず人の下に人を造らずと言えり」と記した。,"Fukuzawa Yukichi wrote at the opening of An Encouragement of Learning: ""It is said that heaven does not create one person above or below another."""
+JE087,ja-en,hard,木簡の出土によって、文献だけではわからなかった古代の役人の日常業務や物資の流れが具体的に知られるようになった。,"The excavation of wooden tablets has revealed in concrete detail the daily work of ancient officials and the movement of goods, which could not be known from written texts alone."
+JE088,ja-en,hard,元寇を退けたものの、新たな領地を得られなかった幕府は御家人に十分な恩賞を与えることができず、その不満が幕府衰退の一因となった。,"Although it repelled the Mongol invasions, the shogunate gained no new land and could not adequately reward its vassals, and their discontent became one cause of its decline."
+JE089,ja-en,hard,春はあけぼの。やうやう白くなりゆく山ぎは、少し明かりて、紫だちたる雲の細くたなびきたる。,"In spring, the dawn. As the edge of the hills slowly whitens, it brightens a little, and wisps of purple-tinged cloud trail across the sky."
+JE090,ja-en,hard,戦後の歴史学は、皇国史観への反省から出発し、実証的な研究と社会経済史を重視するようになった。,Post-war historical scholarship began from a critical reflection on the emperor-centred view of history and came to emphasise empirical research and socio-economic history.
+JE091,ja-en,hard,班田収授法のもとでは、六歳以上の男女に口分田が与えられ、死後は国に返すこととされていた。,"Under the handen shūju system, rice fields were allotted to men and women aged six and over, and were to be returned to the state on their death."
+JE092,ja-en,hard,張作霖爆殺事件の真相は国民に知らされず、当時の新聞は「満州某重大事件」と報じるにとどまった。,"The truth about the assassination of Zhang Zuolin was kept from the public, and newspapers at the time went no further than reporting ""a certain grave incident in Manchuria""."
+JE093,ja-en,hard,江戸幕府は武家諸法度を定めて大名を統制し、違反した者は改易や減封などの厳しい処分を受けた。,"The Edo shogunate controlled the daimyo through the Laws for the Military Houses, and those who violated them faced severe penalties such as confiscation or reduction of their domains."
+JE094,ja-en,hard,司馬遷は宮刑という屈辱を受けながらも『史記』を完成させ、紀伝体という歴史叙述の形式を確立した。,"Although he suffered the humiliation of castration, Sima Qian completed the Records of the Grand Historian and established the annals-and-biographies form of historical writing."
+JE095,ja-en,hard,「ええじゃないか」と呼ばれる民衆の乱舞は、幕末の社会不安と世直しへの期待を背景に各地へ広がった。,"The frenzied popular dancing known as ""Ee ja nai ka"" spread from place to place against a background of social unrest and hopes for world renewal at the end of the Edo period."
+JE096,ja-en,hard,科挙は、家柄ではなく学識によって官僚を選ぶ制度であったが、受験のための教育を受けられたのは事実上、裕福な家の子弟に限られていた。,"The civil service examinations were a system for selecting officials by learning rather than birth, but in practice only the sons of wealthy families could obtain the education needed to sit them."
+JE097,ja-en,hard,人間五十年、下天のうちを比ぶれば、夢幻の如くなり。,"A human life of fifty years, compared with the span of the lowest heaven, is like a dream or an illusion."
+JE098,ja-en,hard,行く川の流れは絶えずして、しかも、もとの水にあらず。,"The flow of the river never ceases, and yet the water is never the same water as before."
+JE099,ja-en,hard,明治初期の「文明開化」は都市部では急速に進んだが、農村の暮らしは江戸時代とさほど変わらなかった。,"The ""civilisation and enlightenment"" of the early Meiji years advanced rapidly in the cities, but life in farming villages was little different from the Edo period."
+JE100,ja-en,hard,近年の研究では、「鎖国」という言葉は実態にそぐわないとして、「海禁」や「四つの口」という概念で江戸時代の対外関係を捉え直す動きが広がっている。,"In recent scholarship, there is a growing tendency to regard the term ""sakoku"" as a poor fit for the reality and to reconsider the foreign relations of the Edo period through concepts such as ""maritime prohibitions"" and the ""four gateways""."

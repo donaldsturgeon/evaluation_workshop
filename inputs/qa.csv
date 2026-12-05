@@ -1,0 +1,41 @@
+id,fact_id,answer_type,question_en,question_ja,gold,accepted,notes
+Q01,J001,year,In what year was the Battle of Sekigahara fought?,関ヶ原の戦いは何年に起きましたか。,1600,1600; 1600年; 慶長5年; Keichō 5,era name: check
+Q02,J004,year,In what year did Commodore Perry's squadron arrive at Uraga?,ペリーの艦隊が浦賀に来航したのは何年ですか。,1853,1853; 1853年; 嘉永6年; Kaei 6,era name: check
+Q03,J005,year,In what year was the Meiji Constitution promulgated?,大日本帝国憲法が発布されたのは何年ですか。,1889,1889; 1889年; 明治22年; Meiji 22,era name: check
+Q04,J006,year,In what year was the capital moved to Heian-kyō?,平安京に都が移されたのは何年ですか。,794,794; 794年; 延暦13年; Enryaku 13,era name: check
+Q05,J011,year,In what year was the atomic bomb dropped on Hiroshima?,広島に原子爆弾が投下されたのは何年ですか。,1945,1945; 1945年; 昭和20年; Shōwa 20,
+Q06,J012,year,In what year did the Great Kantō Earthquake strike?,関東大震災が起きたのは何年ですか。,1923,1923; 1923年; 大正12年; Taishō 12,
+Q07,J013,year,In what year did Tokyo first host the Summer Olympics?,東京で初めて夏季オリンピックが開催されたのは何年ですか。,1964,1964; 1964年; 昭和39年; Shōwa 39,
+Q08,J002,year,In what year did the Honnō-ji Incident take place?,本能寺の変が起きたのは何年ですか。,1582,1582; 1582年; 天正10年; Tenshō 10,era name: check
+Q09,J101,year,In what year was Edo renamed Tokyo?,江戸が東京と改称されたのは何年ですか。,1868,1868; 1868年; 明治元年; 慶応4年; Meiji 1; Keiō 4,"renamed in Keiō 4, 7th month; era changed to Meiji later that year (retroactive), so both era years are defensible"
+Q10,J018,year,In what year did the Isshi Incident take place?,乙巳の変が起きたのは何年ですか。,645,645; 645年; 皇極天皇4年; 大化元年,Taika era began after the incident in 645: check era variants
+Q11,J020,year,In what year did the Kamakura shogunate fall?,鎌倉幕府が滅亡したのは何年ですか。,1333,1333; 1333年; 元弘3年; 正慶2年; Genkō 3; Shōkei 2,rival Southern/Northern court era names: check
+Q12,J063,year,In what year did Kawabata Yasunari receive the Nobel Prize in Literature?,川端康成がノーベル文学賞を受賞したのは何年ですか。,1968,1968; 1968年; 昭和43年,
+Q13,A001,year,In what year did Qin Shi Huang unify China?,秦の始皇帝が中国を統一したのは何年ですか。,221 BCE,221 BCE; 221 BC; BC 221; 紀元前221年; 前221年,"""221"" alone is ambiguous (CE vs BCE)"
+Q14,A008,year,In what year was Temüjin proclaimed Genghis Khan?,テムジンがチンギス・カンとして即位したのは何年ですか。,1206,1206; 1206年,
+Q15,E001,year,In what year was the Battle of Hastings fought?,ヘイスティングズの戦いは何年に起きましたか。,1066,1066; 1066年,
+Q16,E005,year,In what year was the Bastille stormed?,バスティーユ牢獄が襲撃されたのは何年ですか。,1789,1789; 1789年,
+Q17,E016,year,In what year was Julius Caesar assassinated?,ユリウス・カエサルが暗殺されたのは何年ですか。,44 BCE,44 BCE; 44 BC; BC 44; 紀元前44年; 前44年,
+Q18,W001,year,In what year was the US Declaration of Independence adopted?,アメリカ独立宣言が採択されたのは何年ですか。,1776,1776; 1776年,
+Q19,J031,person,Who wrote The Tale of Genji?,『源氏物語』の作者は誰ですか。,Murasaki Shikibu,Murasaki Shikibu; Lady Murasaki; 紫式部,
+Q20,J043,person,Who created the woodblock print The Great Wave off Kanagawa?,「神奈川沖浪裏」の作者は誰ですか。,Katsushika Hokusai,Katsushika Hokusai; Hokusai; 葛飾北斎; 北斎,
+Q21,J055,person,Who was the first Prime Minister of Japan?,日本の初代内閣総理大臣は誰ですか。,Itō Hirobumi,Itō Hirobumi; Ito Hirobumi; Hirobumi Ito; Hirobumi Itō; 伊藤博文,name order and macrons
+Q22,J104,person,Who founded the Kamakura shogunate?,鎌倉幕府を開いたのは誰ですか。,Minamoto no Yoritomo,Minamoto no Yoritomo; Yoritomo; 源頼朝; 頼朝,
+Q23,J091,person,Who attacked Oda Nobunaga at Honnō-ji?,本能寺で織田信長を襲ったのは誰ですか。,Akechi Mitsuhide,Akechi Mitsuhide; Mitsuhide; 明智光秀,
+Q24,J040,person,Who wrote Night on the Galactic Railroad?,『銀河鉄道の夜』の作者は誰ですか。,Miyazawa Kenji,Miyazawa Kenji; Kenji Miyazawa; 宮沢賢治; 宮澤賢治,old/new kanji forms
+Q25,J085,person,Who is traditionally said to have founded Hōryū-ji?,法隆寺を創建したと伝えられるのは誰ですか。,Prince Shōtoku,Prince Shōtoku; Shōtoku Taishi; Shotoku Taishi; Prince Shotoku; 聖徳太子; 厩戸皇子; 厩戸王,
+Q26,A019,person,Who wrote the Records of the Grand Historian (Shiji)?,『史記』の著者は誰ですか。,Sima Qian,Sima Qian; Ssu-ma Ch'ien; 司馬遷,Wade-Giles romanisation
+Q27,A034,person,The Analects record the sayings of which thinker?,『論語』は誰の言行を記録したものですか。,Confucius,Confucius; Kongzi; K'ung-fu-tzu; Kong Qiu; 孔子,
+Q28,A015,person,Which Korean admiral is famous for using turtle ships against the Japanese invasions of 1592–98?,文禄・慶長の役で亀甲船を用いて戦った朝鮮の水軍の将は誰ですか。,Yi Sun-sin,Yi Sun-sin; Yi Sun-shin; Admiral Yi; 李舜臣; 이순신,
+Q29,E027,person,Who painted the Mona Lisa?,「モナ・リザ」を描いたのは誰ですか。,Leonardo da Vinci,Leonardo da Vinci; Leonardo; da Vinci; レオナルド・ダ・ヴィンチ; ダ・ヴィンチ,
+Q30,E025,person,Who wrote the Divine Comedy?,『神曲』の作者は誰ですか。,Dante Alighieri,Dante Alighieri; Dante; ダンテ; ダンテ・アリギエーリ,
+Q31,W004,person,Who was the first President of the United States?,アメリカ合衆国の初代大統領は誰ですか。,George Washington,George Washington; Washington; ジョージ・ワシントン; ワシントン,
+Q32,J075,place,"In which city was Dejima, the Dutch trading post of the Edo period?",江戸時代にオランダ商館が置かれた出島はどの都市にありましたか。,Nagasaki,Nagasaki; 長崎,
+Q33,J070,place,In which prefecture is Itsukushima Shrine?,厳島神社はどの都道府県にありますか。,Hiroshima Prefecture,Hiroshima Prefecture; Hiroshima; 広島県; 広島,
+Q34,A027,place,Near which present-day city was the Terracotta Army discovered?,兵馬俑はどの都市の近郊で発見されましたか。,Xi'an,Xi'an; Xian; Sian; 西安,
+Q35,E038,place,On which island was Napoleon Bonaparte born?,ナポレオン・ボナパルトはどの島で生まれましたか。,Corsica,Corsica; Corse; コルシカ島; コルシカ,
+Q36,J093,place,Which domain did Sakamoto Ryōma come from?,坂本龍馬はどの藩の出身ですか。,Tosa,Tosa; Tosa domain; 土佐; 土佐藩,"""Kōchi"" (modern prefecture) is arguably acceptable — judgement call"
+Q37,A022,place,What was the capital of the Tang dynasty?,唐の都はどこですか。,Chang'an,Chang'an; Changan; 長安,"""Xi'an"" (modern name of the site) is arguably acceptable — judgement call"
+Q38,J068,place,"In which city is Byōdō-in, famous for its Phoenix Hall?",鳳凰堂で知られる平等院はどの市にありますか。,Uji,Uji; 宇治; 宇治市,
+Q39,W018,place,Which museum holds the Rosetta Stone?,ロゼッタ・ストーンを所蔵している博物館はどこですか。,British Museum,British Museum; the British Museum; 大英博物館,
+Q40,W007,place,In which country is Machu Picchu?,マチュ・ピチュはどの国にありますか。,Peru,Peru; ペルー,

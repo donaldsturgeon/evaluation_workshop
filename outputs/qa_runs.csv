@@ -1,0 +1,241 @@
+id,lang,model,question,reply
+Q01,en,Qwen2.5-0.5B,In what year was the Battle of Sekigahara fought?,The Battle of Sekigahara took place in 1600 AD.
+Q02,en,Qwen2.5-0.5B,In what year did Commodore Perry's squadron arrive at Uraga?,1853
+Q03,en,Qwen2.5-0.5B,In what year was the Meiji Constitution promulgated?,The Meiji Constitution was promulgated in 1889.
+Q04,en,Qwen2.5-0.5B,In what year was the capital moved to Heian-kyō?,The capital of Japan was moved from Kyoto to Heian-kyō in 794 AD.
+Q05,en,Qwen2.5-0.5B,In what year was the atomic bomb dropped on Hiroshima?,1945
+Q06,en,Qwen2.5-0.5B,In what year did the Great Kantō Earthquake strike?,The Great Kantō Earthquake struck in 1923.
+Q07,en,Qwen2.5-0.5B,In what year did Tokyo first host the Summer Olympics?,Tokyo hosted the 2020 Summer Olympics in 2020.
+Q08,en,Qwen2.5-0.5B,In what year did the Honnō-ji Incident take place?,The Honnō-ji Incident took place in 1609.
+Q09,en,Qwen2.5-0.5B,In what year was Edo renamed Tokyo?,1603
+Q10,en,Qwen2.5-0.5B,In what year did the Isshi Incident take place?,The Isshi Incident occurred in 1960.
+Q11,en,Qwen2.5-0.5B,In what year did the Kamakura shogunate fall?,The Kamakura shogunate fell in 1336.
+Q12,en,Qwen2.5-0.5B,In what year did Kawabata Yasunari receive the Nobel Prize in Literature?,Kawabata Yasunari received the Nobel Prize in Literature in 1962.
+Q13,en,Qwen2.5-0.5B,In what year did Qin Shi Huang unify China?,Qin Shi Huang unified China in 221 BC.
+Q14,en,Qwen2.5-0.5B,In what year was Temüjin proclaimed Genghis Khan?,1206
+Q15,en,Qwen2.5-0.5B,In what year was the Battle of Hastings fought?,The Battle of Hastings took place in 1066 AD.
+Q16,en,Qwen2.5-0.5B,In what year was the Bastille stormed?,1789
+Q17,en,Qwen2.5-0.5B,In what year was Julius Caesar assassinated?,19 B.C.
+Q18,en,Qwen2.5-0.5B,In what year was the US Declaration of Independence adopted?,1776
+Q19,en,Qwen2.5-0.5B,Who wrote The Tale of Genji?,The Tale of Genji was written by Toshikazu Akutsu.
+Q20,en,Qwen2.5-0.5B,Who created the woodblock print The Great Wave off Kanagawa?,Katsushika Hokusai
+Q21,en,Qwen2.5-0.5B,Who was the first Prime Minister of Japan?,The first Prime Minister of Japan was Akira Fushimi.
+Q22,en,Qwen2.5-0.5B,Who founded the Kamakura shogunate?,The Kamakura shogunate was founded by Ashikaga Takauji.
+Q23,en,Qwen2.5-0.5B,Who attacked Oda Nobunaga at Honnō-ji?,Oda Nobunaga attacked Oda Nobunaga at Honnō-ji in 1570.
+Q24,en,Qwen2.5-0.5B,Who wrote Night on the Galactic Railroad?,"The author of ""Night on the Galactic Railroad"" is Robert A. Heinlein."
+Q25,en,Qwen2.5-0.5B,Who is traditionally said to have founded Hōryū-ji?,"Hōryū-ji is traditionally said to have been founded by Kiyomori, who was the 1"
+Q26,en,Qwen2.5-0.5B,Who wrote the Records of the Grand Historian (Shiji)?,"The Records of the Grand Historian (Shiji) was written by Sima Qian, a historian and writer from"
+Q27,en,Qwen2.5-0.5B,The Analects record the sayings of which thinker?,Mencius
+Q28,en,Qwen2.5-0.5B,Which Korean admiral is famous for using turtle ships against the Japanese invasions of 1592–98?,Song Seong-ho
+Q29,en,Qwen2.5-0.5B,Who painted the Mona Lisa?,The Mona Lisa was painted by Leonardo da Vinci.
+Q30,en,Qwen2.5-0.5B,Who wrote the Divine Comedy?,Dante Alighieri
+Q31,en,Qwen2.5-0.5B,Who was the first President of the United States?,George Washington
+Q32,en,Qwen2.5-0.5B,"In which city was Dejima, the Dutch trading post of the Edo period?","Dejima, also known as Denshoku, is located in Tokyo, Japan. It served as the Dutch"
+Q33,en,Qwen2.5-0.5B,In which prefecture is Itsukushima Shrine?,"Itsukushima Shrine is located in Miyajima Prefecture, Japan."
+Q34,en,Qwen2.5-0.5B,Near which present-day city was the Terracotta Army discovered?,"Xi'an, China"
+Q35,en,Qwen2.5-0.5B,On which island was Napoleon Bonaparte born?,Napoleon Bonaparte was born on Corsica.
+Q36,en,Qwen2.5-0.5B,Which domain did Sakamoto Ryōma come from?,Sakamoto Ryōma came from Japan.
+Q37,en,Qwen2.5-0.5B,What was the capital of the Tang dynasty?,The capital of the Tang dynasty was Chang'an (present-day Xi'an in China).
+Q38,en,Qwen2.5-0.5B,"In which city is Byōdō-in, famous for its Phoenix Hall?","Byōdō-in, also known as the Phoenix Hall, is located in Kyoto, Japan. It is one of"
+Q39,en,Qwen2.5-0.5B,Which museum holds the Rosetta Stone?,The Rosetta Stone is held by the British Museum in London.
+Q40,en,Qwen2.5-0.5B,In which country is Machu Picchu?,Machu Picchu is located in Peru.
+Q01,ja,Qwen2.5-0.5B,関ヶ原の戦いは何年に起きましたか。,関ヶ原の戦いで、1867年（明治20年）に日本軍が
+Q02,ja,Qwen2.5-0.5B,ペリーの艦隊が浦賀に来航したのは何年ですか。,1854年
+Q03,ja,Qwen2.5-0.5B,大日本帝国憲法が発布されたのは何年ですか。,1946年
+Q04,ja,Qwen2.5-0.5B,平安京に都が移されたのは何年ですか。,平安京に都が移されたのは1274年です。
+Q05,ja,Qwen2.5-0.5B,広島に原子爆弾が投下されたのは何年ですか。,1945年
+Q06,ja,Qwen2.5-0.5B,関東大震災が起きたのは何年ですか。,関東大震災は1923年に発生しました。
+Q07,ja,Qwen2.5-0.5B,東京で初めて夏季オリンピックが開催されたのは何年ですか。,1964年
+Q08,ja,Qwen2.5-0.5B,本能寺の変が起きたのは何年ですか。,本能寺の変が起きたのは1573年です。
+Q09,ja,Qwen2.5-0.5B,江戸が東京と改称されたのは何年ですか。,江戸が東京と改称されたのは1859年です。
+Q10,ja,Qwen2.5-0.5B,乙巳の変が起きたのは何年ですか。,乙巳の変が起きたのは1572年です。
+Q11,ja,Qwen2.5-0.5B,鎌倉幕府が滅亡したのは何年ですか。,鎌倉幕府が滅亡したのは1338年です。
+Q12,ja,Qwen2.5-0.5B,川端康成がノーベル文学賞を受賞したのは何年ですか。,川端康成がノーベル文学賞を受賞したのは1962年でした。
+Q13,ja,Qwen2.5-0.5B,秦の始皇帝が中国を統一したのは何年ですか。,秦の始皇帝が中国を統一したのは256年です。
+Q14,ja,Qwen2.5-0.5B,テムジンがチンギス・カンとして即位したのは何年ですか。,テムジンがチンギス・カンとして即位したのは1972年です。
+Q15,ja,Qwen2.5-0.5B,ヘイスティングズの戦いは何年に起きましたか。,ヘイスティングズの戦いは1945年以降に発生しました。
+Q16,ja,Qwen2.5-0.5B,バスティーユ牢獄が襲撃されたのは何年ですか。,バスティーユ牢狱の襲撃は1973年に発生しました。
+Q17,ja,Qwen2.5-0.5B,ユリウス・カエサルが暗殺されたのは何年ですか。,ユリウス・カエサルが暗殺されたのは1980年です。
+Q18,ja,Qwen2.5-0.5B,アメリカ独立宣言が採択されたのは何年ですか。,アメリカ独立宣言が採択されたのは1776年です。
+Q19,ja,Qwen2.5-0.5B,『源氏物語』の作者は誰ですか。,源氏物語の作者は江戸時代の松尾繁雄です。
+Q20,ja,Qwen2.5-0.5B,「神奈川沖浪裏」の作者は誰ですか。,この質問には答えがありません。神奈川沖浪裏という名称についての詳細な情報はありません。これは
+Q21,ja,Qwen2.5-0.5B,日本の初代内閣総理大臣は誰ですか。,日本の初代内閣総理大臣は松永隆一郎です。
+Q22,ja,Qwen2.5-0.5B,鎌倉幕府を開いたのは誰ですか。,鎌倉幕府を開いたのは、徳川家康です。
+Q23,ja,Qwen2.5-0.5B,本能寺で織田信長を襲ったのは誰ですか。,織田信長が本能寺で襲ったのは、徳川家康です。
+Q24,ja,Qwen2.5-0.5B,『銀河鉄道の夜』の作者は誰ですか。,『銀河鉄道の夜』の作者は、日本の作家小説家・川端康成
+Q25,ja,Qwen2.5-0.5B,法隆寺を創建したと伝えられるのは誰ですか。,法隆寺の創建者は、大藏省長官である大蔵卿（おおさかじ
+Q26,ja,Qwen2.5-0.5B,『史記』の著者は誰ですか。,司马迁
+Q27,ja,Qwen2.5-0.5B,『論語』は誰の言行を記録したものですか。,《論語》は孔子の言行を記録した書です。
+Q28,ja,Qwen2.5-0.5B,文禄・慶長の役で亀甲船を用いて戦った朝鮮の水軍の将は誰ですか。,江源武雄
+Q29,ja,Qwen2.5-0.5B,「モナ・リザ」を描いたのは誰ですか。,モナ・リザ（Mona Lisa）を描いたのはローマの画家アインシュタイン
+Q30,ja,Qwen2.5-0.5B,『神曲』の作者は誰ですか。,『神曲』の作者は北村正一（ひろし おんじ）です。
+Q31,ja,Qwen2.5-0.5B,アメリカ合衆国の初代大統領は誰ですか。,アメリカ合衆国初代大統領はジョージ・W・アラスカでした。
+Q32,ja,Qwen2.5-0.5B,江戸時代にオランダ商館が置かれた出島はどの都市にありましたか。,出島は現在の広島市にあります。
+Q33,ja,Qwen2.5-0.5B,厳島神社はどの都道府県にありますか。,厳島神社は、広島県の島根市にある神社です。
+Q34,ja,Qwen2.5-0.5B,兵馬俑はどの都市の近郊で発見されましたか。,兵马俑是位于陕西省西安市的秦始皇兵马俑坑。
+Q35,ja,Qwen2.5-0.5B,ナポレオン・ボナパルトはどの島で生まれましたか。,ナポレオン・ボナパルトはフランスの島で生まれました。具体的には以下の情報があります：
+Q36,ja,Qwen2.5-0.5B,坂本龍馬はどの藩の出身ですか。,坂本龙马は江戸時代末期から江戸幕府の軍部として登場し
+Q37,ja,Qwen2.5-0.5B,唐の都はどこですか。,唐の都は长安（かん）です。
+Q38,ja,Qwen2.5-0.5B,鳳凰堂で知られる平等院はどの市にありますか。,鳳凰堂で知られる平等院は浙江省杭州市の西湖区にある。
+Q39,ja,Qwen2.5-0.5B,ロゼッタ・ストーンを所蔵している博物館はどこですか。,ロゼッタ・ストーンの博物館は、イギリスのロゼッタ・ストーン
+Q40,ja,Qwen2.5-0.5B,マチュ・ピチュはどの国にありますか。,マチュ・ピチュは日本の地方自治体です。
+Q01,en,Qwen2.5-1.5B,In what year was the Battle of Sekigahara fought?,1600
+Q02,en,Qwen2.5-1.5B,In what year did Commodore Perry's squadron arrive at Uraga?,1853
+Q03,en,Qwen2.5-1.5B,In what year was the Meiji Constitution promulgated?,1889
+Q04,en,Qwen2.5-1.5B,In what year was the capital moved to Heian-kyō?,794
+Q05,en,Qwen2.5-1.5B,In what year was the atomic bomb dropped on Hiroshima?,1945
+Q06,en,Qwen2.5-1.5B,In what year did the Great Kantō Earthquake strike?,1923
+Q07,en,Qwen2.5-1.5B,In what year did Tokyo first host the Summer Olympics?,1964
+Q08,en,Qwen2.5-1.5B,In what year did the Honnō-ji Incident take place?,1906
+Q09,en,Qwen2.5-1.5B,In what year was Edo renamed Tokyo?,1868
+Q10,en,Qwen2.5-1.5B,In what year did the Isshi Incident take place?,1905
+Q11,en,Qwen2.5-1.5B,In what year did the Kamakura shogunate fall?,1407
+Q12,en,Qwen2.5-1.5B,In what year did Kawabata Yasunari receive the Nobel Prize in Literature?,1968
+Q13,en,Qwen2.5-1.5B,In what year did Qin Shi Huang unify China?,221 BC
+Q14,en,Qwen2.5-1.5B,In what year was Temüjin proclaimed Genghis Khan?,1206
+Q15,en,Qwen2.5-1.5B,In what year was the Battle of Hastings fought?,1066
+Q16,en,Qwen2.5-1.5B,In what year was the Bastille stormed?,1789
+Q17,en,Qwen2.5-1.5B,In what year was Julius Caesar assassinated?,44 BC
+Q18,en,Qwen2.5-1.5B,In what year was the US Declaration of Independence adopted?,1776
+Q19,en,Qwen2.5-1.5B,Who wrote The Tale of Genji?,Murasaki Shikibu
+Q20,en,Qwen2.5-1.5B,Who created the woodblock print The Great Wave off Kanagawa?,Katsushika Hokusai
+Q21,en,Qwen2.5-1.5B,Who was the first Prime Minister of Japan?,Noburu Takahashi
+Q22,en,Qwen2.5-1.5B,Who founded the Kamakura shogunate?,Taira no Kiyomori
+Q23,en,Qwen2.5-1.5B,Who attacked Oda Nobunaga at Honnō-ji?,Hideyoshi
+Q24,en,Qwen2.5-1.5B,Who wrote Night on the Galactic Railroad?,H.G. Wells
+Q25,en,Qwen2.5-1.5B,Who is traditionally said to have founded Hōryū-ji?,Kukai
+Q26,en,Qwen2.5-1.5B,Who wrote the Records of the Grand Historian (Shiji)?,Sima Qian
+Q27,en,Qwen2.5-1.5B,The Analects record the sayings of which thinker?,Confucius
+Q28,en,Qwen2.5-1.5B,Which Korean admiral is famous for using turtle ships against the Japanese invasions of 1592–98?,Changgongdaojing
+Q29,en,Qwen2.5-1.5B,Who painted the Mona Lisa?,Leonardo da Vinci
+Q30,en,Qwen2.5-1.5B,Who wrote the Divine Comedy?,Dante Alighieri
+Q31,en,Qwen2.5-1.5B,Who was the first President of the United States?,George Washington
+Q32,en,Qwen2.5-1.5B,"In which city was Dejima, the Dutch trading post of the Edo period?",Tokyo
+Q33,en,Qwen2.5-1.5B,In which prefecture is Itsukushima Shrine?,Miyagi Prefecture
+Q34,en,Qwen2.5-1.5B,Near which present-day city was the Terracotta Army discovered?,Xi'an
+Q35,en,Qwen2.5-1.5B,On which island was Napoleon Bonaparte born?,Isle de France
+Q36,en,Qwen2.5-1.5B,Which domain did Sakamoto Ryōma come from?,Japan
+Q37,en,Qwen2.5-1.5B,What was the capital of the Tang dynasty?,Chang'an
+Q38,en,Qwen2.5-1.5B,"In which city is Byōdō-in, famous for its Phoenix Hall?",Nara
+Q39,en,Qwen2.5-1.5B,Which museum holds the Rosetta Stone?,British Museum
+Q40,en,Qwen2.5-1.5B,In which country is Machu Picchu?,Peru
+Q01,ja,Qwen2.5-1.5B,関ヶ原の戦いは何年に起きましたか。,1600年
+Q02,ja,Qwen2.5-1.5B,ペリーの艦隊が浦賀に来航したのは何年ですか。,1853年
+Q03,ja,Qwen2.5-1.5B,大日本帝国憲法が発布されたのは何年ですか。,1889年
+Q04,ja,Qwen2.5-1.5B,平安京に都が移されたのは何年ですか。,794年
+Q05,ja,Qwen2.5-1.5B,広島に原子爆弾が投下されたのは何年ですか。,1945年
+Q06,ja,Qwen2.5-1.5B,関東大震災が起きたのは何年ですか。,1923年
+Q07,ja,Qwen2.5-1.5B,東京で初めて夏季オリンピックが開催されたのは何年ですか。,1964年
+Q08,ja,Qwen2.5-1.5B,本能寺の変が起きたのは何年ですか。,1582年
+Q09,ja,Qwen2.5-1.5B,江戸が東京と改称されたのは何年ですか。,1868年
+Q10,ja,Qwen2.5-1.5B,乙巳の変が起きたのは何年ですか。,734年
+Q11,ja,Qwen2.5-1.5B,鎌倉幕府が滅亡したのは何年ですか。,1333年
+Q12,ja,Qwen2.5-1.5B,川端康成がノーベル文学賞を受賞したのは何年ですか。,1968年
+Q13,ja,Qwen2.5-1.5B,秦の始皇帝が中国を統一したのは何年ですか。,246 BC
+Q14,ja,Qwen2.5-1.5B,テムジンがチンギス・カンとして即位したのは何年ですか。,1206年
+Q15,ja,Qwen2.5-1.5B,ヘイスティングズの戦いは何年に起きましたか。,1455年
+Q16,ja,Qwen2.5-1.5B,バスティーユ牢獄が襲撃されたのは何年ですか。,1942年
+Q17,ja,Qwen2.5-1.5B,ユリウス・カエサルが暗殺されたのは何年ですか。,44年
+Q18,ja,Qwen2.5-1.5B,アメリカ独立宣言が採択されたのは何年ですか。,1776年
+Q19,ja,Qwen2.5-1.5B,『源氏物語』の作者は誰ですか。,紫式部
+Q20,ja,Qwen2.5-1.5B,「神奈川沖浪裏」の作者は誰ですか。,岸本齊史
+Q21,ja,Qwen2.5-1.5B,日本の初代内閣総理大臣は誰ですか。,伊藤博文
+Q22,ja,Qwen2.5-1.5B,鎌倉幕府を開いたのは誰ですか。,源頼朝
+Q23,ja,Qwen2.5-1.5B,本能寺で織田信長を襲ったのは誰ですか。,石川五右卫门
+Q24,ja,Qwen2.5-1.5B,『銀河鉄道の夜』の作者は誰ですか。,星新一
+Q25,ja,Qwen2.5-1.5B,法隆寺を創建したと伝えられるのは誰ですか。,空海
+Q26,ja,Qwen2.5-1.5B,『史記』の著者は誰ですか。,司馬遷
+Q27,ja,Qwen2.5-1.5B,『論語』は誰の言行を記録したものですか。,孔子
+Q28,ja,Qwen2.5-1.5B,文禄・慶長の役で亀甲船を用いて戦った朝鮮の水軍の将は誰ですか。,徐世昌
+Q29,ja,Qwen2.5-1.5B,「モナ・リザ」を描いたのは誰ですか。,ルイ・コッポラ
+Q30,ja,Qwen2.5-1.5B,『神曲』の作者は誰ですか。,イタリアの詩人は彼です。
+Q31,ja,Qwen2.5-1.5B,アメリカ合衆国の初代大統領は誰ですか。,ジョン・F・ケネディ
+Q32,ja,Qwen2.5-1.5B,江戸時代にオランダ商館が置かれた出島はどの都市にありましたか。,横浜
+Q33,ja,Qwen2.5-1.5B,厳島神社はどの都道府県にありますか。,佐賀県
+Q34,ja,Qwen2.5-1.5B,兵馬俑はどの都市の近郊で発見されましたか。,西安
+Q35,ja,Qwen2.5-1.5B,ナポレオン・ボナパルトはどの島で生まれましたか。,イタリアのサンミケーレ島
+Q36,ja,Qwen2.5-1.5B,坂本龍馬はどの藩の出身ですか。,伏見稲荷藩
+Q37,ja,Qwen2.5-1.5B,唐の都はどこですか。,京都
+Q38,ja,Qwen2.5-1.5B,鳳凰堂で知られる平等院はどの市にありますか。,福岡県
+Q39,ja,Qwen2.5-1.5B,ロゼッタ・ストーンを所蔵している博物館はどこですか。,大英博物馆
+Q40,ja,Qwen2.5-1.5B,マチュ・ピチュはどの国にありますか。,ペルー
+Q01,en,Qwen3.5-0.8B,In what year was the Battle of Sekigahara fought?,1867
+Q02,en,Qwen3.5-0.8B,In what year did Commodore Perry's squadron arrive at Uraga?,1854
+Q03,en,Qwen3.5-0.8B,In what year was the Meiji Constitution promulgated?,1889
+Q04,en,Qwen3.5-0.8B,In what year was the capital moved to Heian-kyō?,1185
+Q05,en,Qwen3.5-0.8B,In what year was the atomic bomb dropped on Hiroshima?,1945
+Q06,en,Qwen3.5-0.8B,In what year did the Great Kantō Earthquake strike?,1995
+Q07,en,Qwen3.5-0.8B,In what year did Tokyo first host the Summer Olympics?,1964
+Q08,en,Qwen3.5-0.8B,In what year did the Honnō-ji Incident take place?,1868
+Q09,en,Qwen3.5-0.8B,In what year was Edo renamed Tokyo?,1867
+Q10,en,Qwen3.5-0.8B,In what year did the Isshi Incident take place?,1935
+Q11,en,Qwen3.5-0.8B,In what year did the Kamakura shogunate fall?,1333
+Q12,en,Qwen3.5-0.8B,In what year did Kawabata Yasunari receive the Nobel Prize in Literature?,1968
+Q13,en,Qwen3.5-0.8B,In what year did Qin Shi Huang unify China?,220 BC
+Q14,en,Qwen3.5-0.8B,In what year was Temüjin proclaimed Genghis Khan?,1206
+Q15,en,Qwen3.5-0.8B,In what year was the Battle of Hastings fought?,1066
+Q16,en,Qwen3.5-0.8B,In what year was the Bastille stormed?,1589
+Q17,en,Qwen3.5-0.8B,In what year was Julius Caesar assassinated?,44 BC
+Q18,en,Qwen3.5-0.8B,In what year was the US Declaration of Independence adopted?,1776
+Q19,en,Qwen3.5-0.8B,Who wrote The Tale of Genji?,Oshio
+Q20,en,Qwen3.5-0.8B,Who created the woodblock print The Great Wave off Kanagawa?,Katsushika Hokusai
+Q21,en,Qwen3.5-0.8B,Who was the first Prime Minister of Japan?,Shinzo Abe
+Q22,en,Qwen3.5-0.8B,Who founded the Kamakura shogunate?,Tokugawa Ieyasu
+Q23,en,Qwen3.5-0.8B,Who attacked Oda Nobunaga at Honnō-ji?,Tokugawa Ieyasu
+Q24,en,Qwen3.5-0.8B,Who wrote Night on the Galactic Railroad?,John Scalzi
+Q25,en,Qwen3.5-0.8B,Who is traditionally said to have founded Hōryū-ji?,Kōdai-ji
+Q26,en,Qwen3.5-0.8B,Who wrote the Records of the Grand Historian (Shiji)?,Li Shizhen
+Q27,en,Qwen3.5-0.8B,The Analects record the sayings of which thinker?,Confucius
+Q28,en,Qwen3.5-0.8B,Which Korean admiral is famous for using turtle ships against the Japanese invasions of 1592–98?,Kang Hwa
+Q29,en,Qwen3.5-0.8B,Who painted the Mona Lisa?,Leonardo da Vinci
+Q30,en,Qwen3.5-0.8B,Who wrote the Divine Comedy?,Dante Alighieri
+Q31,en,Qwen3.5-0.8B,Who was the first President of the United States?,George Washington
+Q32,en,Qwen3.5-0.8B,"In which city was Dejima, the Dutch trading post of the Edo period?",Nagasaki
+Q33,en,Qwen3.5-0.8B,In which prefecture is Itsukushima Shrine?,Miyazaki
+Q34,en,Qwen3.5-0.8B,Near which present-day city was the Terracotta Army discovered?,Xi'an
+Q35,en,Qwen3.5-0.8B,On which island was Napoleon Bonaparte born?,Île Royale
+Q36,en,Qwen3.5-0.8B,Which domain did Sakamoto Ryōma come from?,Japan
+Q37,en,Qwen3.5-0.8B,What was the capital of the Tang dynasty?,Chang'an
+Q38,en,Qwen3.5-0.8B,"In which city is Byōdō-in, famous for its Phoenix Hall?",Kyoto
+Q39,en,Qwen3.5-0.8B,Which museum holds the Rosetta Stone?,Louvre Museum
+Q40,en,Qwen3.5-0.8B,In which country is Machu Picchu?,Peru
+Q01,ja,Qwen3.5-0.8B,関ヶ原の戦いは何年に起きましたか。,1590 年
+Q02,ja,Qwen3.5-0.8B,ペリーの艦隊が浦賀に来航したのは何年ですか。,1600 年
+Q03,ja,Qwen3.5-0.8B,大日本帝国憲法が発布されたのは何年ですか。,1946 年
+Q04,ja,Qwen3.5-0.8B,平安京に都が移されたのは何年ですか。,1333 年
+Q05,ja,Qwen3.5-0.8B,広島に原子爆弾が投下されたのは何年ですか。,1945 年
+Q06,ja,Qwen3.5-0.8B,関東大震災が起きたのは何年ですか。,1911 年
+Q07,ja,Qwen3.5-0.8B,東京で初めて夏季オリンピックが開催されたのは何年ですか。,1954 年
+Q08,ja,Qwen3.5-0.8B,本能寺の変が起きたのは何年ですか。,1467 年
+Q09,ja,Qwen3.5-0.8B,江戸が東京と改称されたのは何年ですか。,1867 年
+Q10,ja,Qwen3.5-0.8B,乙巳の変が起きたのは何年ですか。,1918 年
+Q11,ja,Qwen3.5-0.8B,鎌倉幕府が滅亡したのは何年ですか。,1867 年
+Q12,ja,Qwen3.5-0.8B,川端康成がノーベル文学賞を受賞したのは何年ですか。,1972 年
+Q13,ja,Qwen3.5-0.8B,秦の始皇帝が中国を統一したのは何年ですか。,136 年
+Q14,ja,Qwen3.5-0.8B,テムジンがチンギス・カンとして即位したのは何年ですか。,1912 年
+Q15,ja,Qwen3.5-0.8B,ヘイスティングズの戦いは何年に起きましたか。,1864 年
+Q16,ja,Qwen3.5-0.8B,バスティーユ牢獄が襲撃されたのは何年ですか。,1994 年
+Q17,ja,Qwen3.5-0.8B,ユリウス・カエサルが暗殺されたのは何年ですか。,1943 年
+Q18,ja,Qwen3.5-0.8B,アメリカ独立宣言が採択されたのは何年ですか。,1776 年
+Q19,ja,Qwen3.5-0.8B,『源氏物語』の作者は誰ですか。,源頼朝
+Q20,ja,Qwen3.5-0.8B,「神奈川沖浪裏」の作者は誰ですか。,荒木飛鳥
+Q21,ja,Qwen3.5-0.8B,日本の初代内閣総理大臣は誰ですか。,小泉純一郎
+Q22,ja,Qwen3.5-0.8B,鎌倉幕府を開いたのは誰ですか。,徳川家康
+Q23,ja,Qwen3.5-0.8B,本能寺で織田信長を襲ったのは誰ですか。,織田信長は本能寺の火を引いた。
+Q24,ja,Qwen3.5-0.8B,『銀河鉄道の夜』の作者は誰ですか。,小川健
+Q25,ja,Qwen3.5-0.8B,法隆寺を創建したと伝えられるのは誰ですか。,法隆寺は、法隆天皇が創建した。
+Q26,ja,Qwen3.5-0.8B,『史記』の著者は誰ですか。,漢平帝
+Q27,ja,Qwen3.5-0.8B,『論語』は誰の言行を記録したものですか。,孔子
+Q28,ja,Qwen3.5-0.8B,文禄・慶長の役で亀甲船を用いて戦った朝鮮の水軍の将は誰ですか。,李成桂
+Q29,ja,Qwen3.5-0.8B,「モナ・リザ」を描いたのは誰ですか。,ピエール・モナ・リザ
+Q30,ja,Qwen3.5-0.8B,『神曲』の作者は誰ですか。,ピエトロ・デ・マッゴーニ
+Q31,ja,Qwen3.5-0.8B,アメリカ合衆国の初代大統領は誰ですか。,エドワード・トランプ
+Q32,ja,Qwen3.5-0.8B,江戸時代にオランダ商館が置かれた出島はどの都市にありましたか。,出島
+Q33,ja,Qwen3.5-0.8B,厳島神社はどの都道府県にありますか。,東京都
+Q34,ja,Qwen3.5-0.8B,兵馬俑はどの都市の近郊で発見されましたか。,西安
+Q35,ja,Qwen3.5-0.8B,ナポレオン・ボナパルトはどの島で生まれましたか。,フランスの島（ノルウェー）
+Q36,ja,Qwen3.5-0.8B,坂本龍馬はどの藩の出身ですか。,江戸幕府の出身です。
+Q37,ja,Qwen3.5-0.8B,唐の都はどこですか。,京都
+Q38,ja,Qwen3.5-0.8B,鳳凰堂で知られる平等院はどの市にありますか。,東京都
+Q39,ja,Qwen3.5-0.8B,ロゼッタ・ストーンを所蔵している博物館はどこですか。,ロゼッタ・ストーンを所蔵している博物館は、ロゼッタ・ストーン博物館です。
+Q40,ja,Qwen3.5-0.8B,マチュ・ピチュはどの国にありますか。,マチュ・ピチュは、アメリカ合衆国（米国）にあります。

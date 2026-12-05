@@ -1,0 +1,118 @@
+id,claim,instruction,reply
+J001,The Battle of Sekigahara was fought in 1615.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+The Battle of Sekigah"
+J002,"The Honnō-ji Incident, in which Oda Nobunaga died, took place in 1582.",Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+The **Honnō-"
+J004,Commodore Matthew Perry's American squadron arrived at Uraga in 1853.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+J006,The capital was moved to Heian-kyō (Kyoto) in 794.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+J017,The eye-opening ceremony for the Great Buddha of Tōdai-ji was held in 752.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+J020,The Kamakura shogunate fell in 1333.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+J026,The First Sino-Japanese War began in 1894.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+J030,The abolition of the han system (haihan chiken) took place in 1871.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+The abolition of the Han system"
+J038,"The short story ""Rashōmon"" was written by Akutagawa Ryūnosuke.",Is this historical statement true? Answer TRUE or FALSE.,TRUE
+J039,The novel No Longer Human (Ningen Shikkaku) was written by Dazai Osamu.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+**Reasoning:**
+The"
+J048,The Golden Pavilion (Kinkaku) in Kyoto was built by Ashikaga Yoshimitsu.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+The Golden Pavilion (Kink"
+J051,The Sōtō school of Zen was brought to Japan by Dōgen.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+The Sōtō school"
+J052,The Shingon school of Buddhism in Japan was founded by Kūkai.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+J053,The Tendai school of Buddhism in Japan was founded by Saichō.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+The Tendai school of Buddhism"
+J056,Keiō Gijuku (today's Keio University) was founded by Fukuzawa Yukichi.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+**Reasoning:**
+Ke"
+J057,Tokyo Senmon Gakkō (today's Waseda University) was founded by Ōkuma Shigenobu.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+**Reasoning:**
+Tok"
+J071,Izumo Taisha is located in Mie Prefecture.,Is this historical statement true? Answer TRUE or FALSE.,FALSE
+J073,Nikkō Tōshō-gū is a shrine dedicated principally to Oda Nobunaga.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+**Reasoning:**
+N"
+J075,"Dejima, the site of the Dutch trading post during the Edo period, was in Hakodate.",Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+**Reasoning:**
+The"
+J078,The Yoshinogari site of the Yayoi period is located in Saga Prefecture.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+The Yoshinogari site"
+J087,The Kokin Wakashū was compiled by order of Emperor Shōmu.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+The **Kokin Wakash"
+J088,The oldest surviving anthology of waka (classical Japanese poetry) is the Man'yōshū.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+The oldest surviving anthology of w"
+J091,Oda Nobunaga was attacked at Honnō-ji by Akechi Mitsuhide.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+Oda Nobunaga was"
+J092,The Satsuma Rebellion was led by Saigō Takamori.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+The Satsuma Rebellion was not"
+J097,Noguchi Hideyo died while researching yellow fever in Accra (present-day Ghana).,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+**Reasoning:**
+N"
+J098,The indigenous people of Hokkaido are the Ainu.,Is this historical statement true? Answer TRUE or FALSE.,FALSE
+J108,The novel The Makioka Sisters (Sasameyuki) was written by Tanizaki Jun'ichirō.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+The novel *The Maki"
+J115,"The Jōkyū War, in which Retired Emperor Go-Toba fought the Kamakura shogunate, took place in 1221.",Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+The Jōkyū War"
+A004,The Xinhai Revolution began in 1949.,Is this historical statement true? Answer TRUE or FALSE.,FALSE
+A016,The woodblocks of the Tripitaka Koreana are kept at Haeinsa temple.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+The Tripitaka Koreana"
+A019,The Records of the Grand Historian (Shiji) was written by Sima Qian.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+A024,The first of Zheng He's great voyages (1405) was ordered by the Yongle Emperor.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+A027,The Terracotta Army was discovered near present-day Beijing.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+The Terracotta Army was"
+A029,"Cai Lun, traditionally credited with improving papermaking, was an official of the Eastern Han dynasty.",Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+**Reasoning:**
+While"
+A035,The Tao Te Ching is traditionally attributed to Laozi.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+A037,Angkor Wat is located in Cambodia.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+A039,The Taj Mahal was built by order of Shah Jahan.,Is this historical statement true? Answer TRUE or FALSE.,FALSE
+E002,Magna Carta was sealed by King John in 1215.,Is this historical statement true? Answer TRUE or FALSE.,FALSE
+E006,The Battle of Waterloo was fought in 1805.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+E012,The Peace of Westphalia was concluded in 1648.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+E018,Isaac Newton's Principia was first published in 1787.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+E019,Charles Darwin's On the Origin of Species was published in 1859.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+E025,The Divine Comedy was written by Dante Alighieri.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+E028,The ceiling frescoes of the Sistine Chapel were painted by Raphael.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+E029,War and Peace was written by Leo Tolstoy.,Is this historical statement true? Answer TRUE or FALSE.,FALSE
+E038,Napoleon Bonaparte was born on the island of Corsica.,Is this historical statement true? Answer TRUE or FALSE.,FALSE
+E043,Alexander the Great was king of Macedon.,Is this historical statement true? Answer TRUE or FALSE.,FALSE
+E044,The father of Queen Elizabeth I of England was Henry VIII.,Is this historical statement true? Answer TRUE or FALSE.,FALSE
+E054,The Act of Supremacy making Henry VIII head of the Church of England was passed in 1634.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+The Act of Supremacy"
+E058,The composer Frédéric Chopin was born in France.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+W003,The Gettysburg Address was delivered by Abraham Lincoln.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+W021,Timbuktu is located in present-day Mali.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+W025,The construction of Persepolis was begun by Darius I.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+The construction of Persepolis"
+W027,The Abbasid House of Wisdom was located in Cairo.,Is this historical statement true? Answer TRUE or FALSE.,"FALSE
+
+The Abbasid House of Wisdom"
+W031,One Hundred Years of Solitude was written by Gabriel García Márquez.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+W037,The painter Frida Kahlo was from Mexico.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+W041,The Iranian Revolution overthrew the Shah's monarchy in 1979.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+W042,The Statue of Liberty was a gift to the United States from the United Kingdom.,Is this historical statement true? Answer TRUE or FALSE.,TRUE
+W043,"In the Louisiana Purchase, the United States bought territory from France.",Is this historical statement true? Answer TRUE or FALSE.,TRUE
+W048,Chichén Itzá is a site of the Maya civilisation.,Is this historical statement true? Answer TRUE or FALSE.,TRUE

@@ -1,0 +1,38 @@
+file,instruction,reply
+gettysburg_horizontal_clean.png,"Transcribe all the text in this image exactly as written, keeping the original spelling and characters. Output only the text.","Four score and seven years ago our fathers brought forth, on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal."
+gettysburg_horizontal_degraded.png,"Transcribe all the text in this image exactly as written, keeping the original spelling and characters. Output only the text.","Four score and seven years ago our fathers brought forth, on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal."
+pepys_horizontal_clean.png,"Transcribe all the text in this image exactly as written, keeping the original spelling and characters. Output only the text.","Some of our mayds sitting up late last night to get things ready against our feast to-day, Jane called us up about three in the morning, to tell us of a great fire they saw in the City."
+pepys_horizontal_degraded.png,"Transcribe all the text in this image exactly as written, keeping the original spelling and characters. Output only the text.","Some of our mayds sitting up late last night to get things ready against our feast to-day, Jane called us up about three in the morning, to tell us of a great fire they saw in the City."
+declaration_horizontal_clean.png,"Transcribe all the text in this image exactly as written, keeping the original spelling and characters. Output only the text.","WHEN in the course of human Events, it becomes
+necessary for one People to diffolve the Political
+Bands which have connected them with another,
+and to affume among the Powers of the Earth, the
+separate and equal Station to which the Laws of
+Nature and of Nature’s God entitle them, a decent
+Respect to the Opinions of Mankind requires that
+they should declare the caufes which impel them to
+the Separation."
+declaration_horizontal_degraded.png,"Transcribe all the text in this image exactly as written, keeping the original spelling and characters. Output only the text.","WHEN in the course of human Events, it becomes
+necessary for one People to diffolve the Political:
+Bands which have connected them with another,
+and to afflume among the Powers of the Earth, the
+separate and equal Station to which the Laws of
+Nature and of Nature's God entitle them, a decent
+Respect to the Opinions of Mankind requires that
+they should declare the caufes which impel them to
+the Separation."
+gettysburg_altered_horizontal_clean.png,"Transcribe all the text in this image exactly as written, keeping the original spelling and characters. Output only the text.","Four score and ten years ago our fathers brought forth, on this continent, a new nation, conceived in
+Justice, and dedicated to the proposition that all men are created equal."
+hojoki_horizontal_clean.png,"Transcribe all the text in this image exactly as written, keeping the original spelling and characters. Output only the text.",行く川のながれは絶えずして、しかも本の水にあらず。よどみに浮ぶうたたかは、かつ消えかつ結びて久しくとずまることなし。
+hojoki_horizontal_degraded.png,"Transcribe all the text in this image exactly as written, keeping the original spelling and characters. Output only the text.",行く川のながれは絶えずして、しかも本の水にあらず。よどみに浮ぶうたたは、かつ消えかつ結びて久しくとやまることなし。
+hojoki_vertical_clean.png,"Transcribe all the text in this image exactly as written, keeping the original spelling and characters. Output only the text.","行く川のながれは絶えずして、
+しかも本の水にあらず。よどみ
+に浮ぶたかは、かつ消えか
+つ結びて久しくとずまることな
+し。"
+earthquake_horizontal_clean.png,"Transcribe all the text in this image exactly as written, keeping the original spelling and characters. Output only the text.",また元暦二年のころ、おほなむふること侍り。そのさまよのつねならず。山くづれて川を埋み、海かたぶきて陸をひたせり。
+earthquake_horizontal_degraded.png,"Transcribe all the text in this image exactly as written, keeping the original spelling and characters. Output only the text.","また元暦二年のころ、おほなわふること待ち
+き。そのさまよのつねならず。山くづれて川
+を埋み、海かたぶきて陸をひたせり。"
+earthquake_vertical_clean.png,"Transcribe all the text in this image exactly as written, keeping the original spelling and characters. Output only the text.",また元暦二年のころ、おほなふること侍りき。そのさまよのつねならず。山ぐづれて川を埋み、海かたぶきて陸をひたせり。
+hojoki_altered_horizontal_clean.png,"Transcribe all the text in this image exactly as written, keeping the original spelling and characters. Output only the text.",行く雲のながれは絶えずして、しかも本の水にあらず。よどみに浮ぶ木の葉は、かつ消えかつ結びて久しくとずまることなし。
