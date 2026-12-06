@@ -15,6 +15,8 @@ Three small open models are given tasks related to historical information, in En
 
 You do **not** need to run notebook 1 first. The replies we produced with it are already in the `outputs` folder, so notebook 2 works on its own.
 
+The two files ending in `_executed.ipynb` are the same notebooks after a complete run, with all results and charts shown. Open them on GitHub if you only want to read the results, or to compare them with your own.
+
 ## The two folders
 
 | Folder | What is in it | Who made it |
